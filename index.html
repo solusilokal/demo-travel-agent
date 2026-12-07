@@ -1,0 +1,4691 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusantara Journey | Paket Wisata Indonesia & Travel Agency</title>
+    <meta name="description" content="Temukan paket wisata Indonesia bersama Nusantara Journey. Pilihan open trip, private trip, family holiday, dan perjalanan custom ke destinasi menarik.">
+    <link rel="canonical" href="https://nusantarajourney.demo/">
+    <link rel="icon" type="image/webp" href="gambarasset/favicon.ico">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Nusantara Journey | Paket Wisata Indonesia & Travel Agency">
+    <meta property="og:description" content="Temukan keindahan Indonesia melalui perjalanan yang dirancang untuk menghadirkan pengalaman baru, destinasi istimewa, dan momen yang berkesan.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+
+    <!-- Google Fonts: DM Serif Display, Manrope, Inter, Caveat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Structured Data (LocalBusiness / TravelAgency) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "NUSANTARA JOURNEY",
+      "description": "Travel agency dan tour operator penyedia paket wisata domestik, open trip, private trip, dan custom itinerary di seluruh Indonesia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kota Bogor",
+        "addressLocality": "Bogor",
+        "addressRegion": "Jawa Barat",
+        "addressCountry": "ID"
+      },
+      "openingHours": "Mo-Sa 08:00-17:00"
+    }
+    </script>
+
+    <style>
+        /* ==========================================================================
+           1. DESIGN TOKENS & VARIABLES
+           ========================================================================== */
+        :root {
+            --primary-dark: #073B3A;
+            --deep-navy: #102D3B;
+            --teal: #087F83;
+            --cyan-accent: #0ECAD3;
+            --lime-accent: #B8E986;
+            --lime-hover: #a6db70;
+            --orange-accent: #FF7A00;
+            --warm-white: #F8F8F3;
+            --white: #FFFFFF;
+            --text-dark: #172525;
+            --text-muted: #71817D;
+            --whatsapp: #25D366;
+            --whatsapp-hover: #1ebe5d;
+            --border-light: rgba(23, 37, 37, 0.1);
+            --border-dark: rgba(255, 255, 255, 0.14);
+
+            --font-serif: 'DM Serif Display', Georgia, serif;
+            --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-script: 'Caveat', cursive;
+
+            --radius-sm: 8px;
+            --radius-md: 14px;
+            --radius-lg: 22px;
+            --radius-pill: 9999px;
+
+            --shadow-soft: 0 12px 32px rgba(7, 59, 58, 0.06);
+            --shadow-elevated: 0 20px 44px rgba(7, 59, 58, 0.14);
+            --transition-base: 300ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* ==========================================================================
+           2. RESET & BASE STYLES
+           ========================================================================== */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 16px;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--warm-white);
+            line-height: 1.65;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button, input, select, textarea {
+            font-family: inherit;
+            font-size: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Typography Hierarchy */
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-heading);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        .eyebrow--lime {
+            color: var(--lime-accent);
+        }
+
+        .eyebrow--teal {
+            color: var(--teal);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            line-height: 1.18;
+            letter-spacing: -0.02em;
+        }
+
+        .editorial-title {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+
+        .script-accent {
+            font-family: var(--font-script);
+            font-weight: 700;
+            font-size: 1.25em;
+            line-height: 0.9;
+        }
+
+        .section-padding {
+            padding: 5.5rem 0;
+        }
+
+        .section-header {
+            max-width: 680px;
+            margin-bottom: 3.25rem;
+        }
+
+        .section-header--center {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin: 0.65rem 0 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.05rem;
+            opacity: 0.85;
+        }
+
+        /* ==========================================================================
+           3. BUTTON SYSTEM & MICRO-INTERACTIONS
+           ========================================================================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            min-height: 46px;
+            padding: 0.8rem 1.65rem;
+            border-radius: var(--radius-pill);
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            border: 1.5px solid transparent;
+            cursor: pointer;
+            transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+                        background-color 260ms ease,
+                        color 260ms ease,
+                        border-color 260ms ease,
+                        box-shadow 260ms ease;
+        }
+
+        .btn svg {
+            width: 18px;
+            height: 18px;
+            transition: transform 260ms ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn:hover svg.arrow-icon {
+            transform: translateX(4px);
+        }
+
+        .btn:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        .btn--lime {
+            background-color: var(--lime-accent);
+            color: var(--primary-dark);
+            box-shadow: 0 8px 24px rgba(184, 233, 134, 0.28);
+        }
+
+        .btn--lime:hover {
+            background-color: var(--lime-hover);
+            box-shadow: 0 12px 28px rgba(184, 233, 134, 0.4);
+        }
+
+        .btn--whatsapp {
+            background-color: var(--whatsapp);
+            color: var(--white);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn--whatsapp:hover {
+            background-color: var(--whatsapp-hover);
+            box-shadow: 0 12px 28px rgba(37, 211, 102, 0.38);
+        }
+
+        .btn--teal {
+            background-color: var(--primary-dark);
+            color: var(--white);
+        }
+
+        .btn--teal:hover {
+            background-color: var(--teal);
+            box-shadow: 0 10px 24px rgba(8, 127, 131, 0.25);
+        }
+
+        .btn--outline-light {
+            background-color: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.45);
+            color: var(--white);
+            backdrop-filter: blur(6px);
+        }
+
+        .btn--outline-light:hover {
+            background-color: var(--white);
+            color: var(--primary-dark);
+            border-color: var(--white);
+        }
+
+        .btn--outline-dark {
+            background-color: transparent;
+            border-color: var(--primary-dark);
+            color: var(--primary-dark);
+        }
+
+        .btn--outline-dark:hover {
+            background-color: var(--primary-dark);
+            color: var(--white);
+        }
+
+        /* ==========================================================================
+           4. PAGE LOADING SCREEN
+           ========================================================================== */
+        .loader-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background-color: var(--primary-dark);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1.25rem;
+            transition: opacity 550ms ease, visibility 550ms ease;
+        }
+
+        .loader-screen.is-hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .loader-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.35rem;
+            letter-spacing: 0.14em;
+            animation: loaderFadeIn 600ms ease forwards;
+        }
+
+        .loader-bar-wrap {
+            width: 180px;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.16);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .loader-bar-fill {
+            width: 0%;
+            height: 100%;
+            background-color: var(--lime-accent);
+            animation: loaderProgress 850ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes loaderFadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes loaderProgress {
+            to { width: 100%; }
+        }
+
+        /* ==========================================================================
+           5. STICKY NAVIGATION
+           ========================================================================== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.15rem 0;
+            transition: background-color 320ms ease, padding 320ms ease, box-shadow 320ms ease;
+        }
+
+        .navbar.is-scrolled {
+            background-color: rgba(7, 59, 58, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 0.85rem 0;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+        }
+
+        .navbar__inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--white);
+            z-index: 1002;
+        }
+
+        .brand-logo__mark {
+            width: 42px;
+            height: 42px;
+            aspect-ratio: 1 / 1;
+            border-radius: 10px;
+            overflow: hidden;
+            flex-shrink: 0;
+            background-color: transparent;
+        }
+
+        .brand-logo__mark img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .brand-logo__mark img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .brand-logo__text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-logo__name {
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.05rem;
+            letter-spacing: 0.1em;
+            line-height: 1.1;
+        }
+
+        .brand-logo__sub {
+            font-size: 0.64rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--lime-accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1.75rem;
+        }
+
+        .nav-link {
+            position: relative;
+            color: rgba(255, 255, 255, 0.88);
+            font-family: var(--font-heading);
+            font-size: 0.88rem;
+            font-weight: 600;
+            padding: 0.4rem 0;
+            transition: color 240ms ease;
+            white-space: nowrap;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--lime-accent);
+            border-radius: 2px;
+            transition: width 280ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .nav-link:hover,
+        .nav-link.is-active {
+            color: var(--white);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.is-active::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .hamburger-btn {
+            display: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--white);
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        /* Mobile Slide-in Menu */
+        .mobile-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(7, 30, 30, 0.65);
+            backdrop-filter: blur(4px);
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 300ms ease, visibility 300ms ease;
+        }
+
+        .mobile-overlay.is-open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .mobile-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: min(84vw, 340px);
+            height: 100dvh;
+            background-color: var(--primary-dark);
+            z-index: 1002;
+            padding: 5.5rem 1.75rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transform: translateX(100%);
+            transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1);
+            box-shadow: -12px 0 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .mobile-drawer.is-open {
+            transform: translateX(0);
+        }
+
+        .mobile-drawer__links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .mobile-drawer__link {
+            display: block;
+            padding: 0.85rem 0.5rem;
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .mobile-drawer__link:hover {
+            color: var(--lime-accent);
+        }
+
+        /* ==========================================================================
+           6. HERO SECTION — CINEMATIC EDITORIAL (DINAMIS SESUAI TUJUAN)
+           ========================================================================== */
+        .hero {
+            position: relative;
+            min-height: 94vh;
+            display: flex;
+            align-items: center;
+            padding: 8.5rem 0 7.5rem;
+            background-color: var(--primary-dark);
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        .hero__bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .hero__bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 45%;
+            transform: scale(1.06);
+            transition: opacity 650ms ease, transform 14s ease-out;
+        }
+
+        .hero__bg img.is-fading {
+            opacity: 0.25;
+        }
+
+        /* Editorial Left-to-Right Gradient & Subtle Vignette */
+        .hero__overlay {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 75% 40%, transparent 25%, rgba(7, 59, 58, 0.45) 100%),
+                linear-gradient(95deg, rgba(7, 45, 45, 0.88) 0%, rgba(7, 59, 58, 0.62) 52%, rgba(16, 45, 59, 0.25) 100%),
+                linear-gradient(180deg, rgba(7, 38, 38, 0.55) 0%, transparent 25%, rgba(7, 59, 58, 0.72) 100%);
+        }
+
+        .hero__grid {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            align-items: end;
+            gap: 2rem;
+        }
+
+        .hero__content {
+            max-width: 700px;
+        }
+
+        .hero__eyebrow {
+            opacity: 0;
+            animation: heroFadeUp 700ms ease 250ms forwards;
+        }
+
+        .hero__title {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            font-size: clamp(2.65rem, 6vw, 4.75rem);
+            line-height: 1.06;
+            margin: 1rem 0 1.25rem;
+            opacity: 0;
+            animation: heroFadeUp 750ms ease 400ms forwards;
+        }
+
+        .hero__title .highlight-story {
+            color: var(--lime-accent);
+            font-family: var(--font-script);
+            font-size: 1.22em;
+            padding: 0 0.08em;
+        }
+
+        .hero__sub {
+            font-size: clamp(1rem, 1.4vw, 1.15rem);
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 580px;
+            margin-bottom: 1rem;
+            opacity: 0;
+            animation: heroFadeUp 750ms ease 550ms forwards;
+        }
+
+        .hero__note {
+            font-size: 0.92rem;
+            color: var(--lime-accent);
+            font-weight: 500;
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: heroFadeUp 750ms ease 650ms forwards;
+        }
+
+        .hero__ctas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            opacity: 0;
+            animation: heroFadeUp 750ms ease 750ms forwards;
+        }
+
+        @keyframes heroFadeUp {
+            from { opacity: 0; transform: translateY(22px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Floating Destination Tag & Controls on Right */
+        .hero__badge-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0.75rem;
+            align-self: flex-end;
+            opacity: 0;
+            animation: heroFadeRight 800ms ease 850ms forwards;
+        }
+
+        @keyframes heroFadeRight {
+            from { opacity: 0; transform: translateX(26px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .hero__location-card {
+            background: rgba(7, 59, 58, 0.72);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(184, 233, 134, 0.4);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.35rem;
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+            min-width: 265px;
+            transition: border-color 300ms ease;
+        }
+
+        .hero__location-pin {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(184, 233, 134, 0.16);
+            color: var(--lime-accent);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .hero__location-title {
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 0.92rem;
+            letter-spacing: 0.12em;
+            color: var(--white);
+            text-transform: uppercase;
+        }
+
+        .hero__location-sub {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.82);
+        }
+
+        .hero__dots {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.35rem 0.65rem;
+            background: rgba(7, 59, 58, 0.55);
+            border-radius: var(--radius-pill);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+        }
+
+        .hero__dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.35);
+            border: none;
+            cursor: pointer;
+            transition: width 260ms ease, background-color 260ms ease;
+        }
+
+        .hero__dot.is-active {
+            width: 22px;
+            border-radius: var(--radius-pill);
+            background: var(--lime-accent);
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 4.2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.35rem;
+            color: rgba(255, 255, 255, 0.78);
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            animation: gentleFloat 2.4s ease-in-out infinite;
+        }
+
+        @keyframes gentleFloat {
+            0%, 100% { transform: translate(-50%, 0); }
+            50% { transform: translate(-50%, 6px); }
+        }
+
+        /* ==========================================================================
+           7. TRAVEL INQUIRY BAR (OVERLAPPING HERO)
+           ========================================================================== */
+        .inquiry-bar-section {
+            position: relative;
+            z-index: 20;
+            margin-top: -3.6rem;
+        }
+
+        .inquiry-bar {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 1.35rem;
+            box-shadow: 0 22px 50px rgba(7, 59, 58, 0.14);
+            border: 1px solid rgba(7, 59, 58, 0.08);
+        }
+
+        .inquiry-bar__form {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 0.9fr 1fr auto;
+            gap: 1rem;
+            align-items: end;
+        }
+
+        .bar-field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .bar-field label {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-family: var(--font-heading);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        .bar-field label svg {
+            width: 14px;
+            height: 14px;
+            color: var(--teal);
+        }
+
+        .bar-input {
+            width: 100%;
+            height: 46px;
+            padding: 0 0.95rem;
+            border-radius: var(--radius-sm);
+            border: 1.5px solid #E1E7E5;
+            background-color: var(--warm-white);
+            color: var(--text-dark);
+            font-size: 0.92rem;
+            font-weight: 500;
+            transition: border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+        }
+
+        .bar-input:focus {
+            outline: none;
+            border-color: var(--teal);
+            background-color: var(--white);
+            box-shadow: 0 0 0 3px rgba(8, 127, 131, 0.14);
+        }
+
+        /* ==========================================================================
+           8. TRUST / VALUE BAR
+           ========================================================================== */
+        .trust-bar {
+            padding: 2.75rem 0 1.5rem;
+            background-color: var(--warm-white);
+        }
+
+        .trust-bar__grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .trust-item__icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background-color: rgba(8, 127, 131, 0.1);
+            color: var(--teal);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .trust-item__title {
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .trust-item__sub {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           9. POPULAR DESTINATIONS (DEEP TEAL)
+           ========================================================================== */
+        .destinations-section {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            position: relative;
+        }
+
+        .destinations-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .dest-card {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 3 / 4;
+            border: 1.5px solid rgba(255, 255, 255, 0.12);
+            cursor: pointer;
+            transition: border-color 320ms ease, box-shadow 320ms ease, transform 320ms ease;
+        }
+
+        .dest-card img {
+            width: 100%;
+            height: 100%;
+            transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .dest-card__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(7, 35, 35, 0.05) 35%, rgba(7, 45, 45, 0.92) 100%);
+            transition: opacity 320ms ease;
+        }
+
+        .dest-card__body {
+            position: absolute;
+            inset: auto 0 0 0;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .dest-card__loc {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--lime-accent);
+        }
+
+        .dest-card__title-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        .dest-card__title {
+            font-family: var(--font-serif);
+            font-size: 1.55rem;
+            color: var(--white);
+        }
+
+        .dest-card__arrow {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.14);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            transition: background-color 280ms ease, color 280ms ease, transform 280ms ease;
+        }
+
+        .dest-card__desc {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.45;
+        }
+
+        .dest-card:hover {
+            border-color: var(--lime-accent);
+            box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+        }
+
+        .dest-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .dest-card:hover .dest-card__body {
+            transform: translateY(-5px);
+        }
+
+        .dest-card:hover .dest-card__arrow {
+            background-color: var(--lime-accent);
+            color: var(--primary-dark);
+            transform: translateX(4px);
+        }
+
+        /* ==========================================================================
+           10. TOUR PACKAGES CATALOG (WARM WHITE)
+           ========================================================================== */
+        .packages-section {
+            background-color: var(--warm-white);
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .filter-btn {
+            min-height: 44px;
+            padding: 0.55rem 1.25rem;
+            border-radius: var(--radius-pill);
+            border: 1.5px solid #DCE3E0;
+            background-color: var(--white);
+            color: var(--text-dark);
+            font-family: var(--font-heading);
+            font-size: 0.86rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 240ms ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--teal);
+            color: var(--teal);
+        }
+
+        .filter-btn.is-active {
+            background-color: var(--primary-dark);
+            border-color: var(--primary-dark);
+            color: var(--white);
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.85rem;
+        }
+
+        .pkg-card {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid rgba(23, 37, 37, 0.08);
+            box-shadow: var(--shadow-soft);
+            display: flex;
+            flex-direction: column;
+            transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+                        box-shadow 320ms ease;
+        }
+
+        .pkg-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .pkg-card__media {
+            position: relative;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+        }
+
+        .pkg-card__media img {
+            width: 100%;
+            height: 100%;
+            transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .pkg-card:hover .pkg-card__media img {
+            transform: scale(1.07);
+        }
+
+        .pkg-card__badges {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            right: 1rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+            pointer-events: none;
+        }
+
+        .badge-pill {
+            padding: 0.38rem 0.85rem;
+            border-radius: var(--radius-pill);
+            font-family: var(--font-heading);
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+        }
+
+        .badge-pill--type {
+            background-color: var(--primary-dark);
+            color: var(--lime-accent);
+        }
+
+        .badge-pill--duration {
+            background-color: rgba(255, 255, 255, 0.92);
+            color: var(--text-dark);
+            backdrop-filter: blur(4px);
+        }
+
+        .pkg-card__body {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .pkg-card__loc {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--teal);
+            margin-bottom: 0.35rem;
+        }
+
+        .pkg-card__title {
+            font-size: 1.32rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 0.65rem;
+        }
+
+        .pkg-card__highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1.15rem;
+        }
+
+        .highlight-chip {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            background-color: var(--warm-white);
+            padding: 0.28rem 0.65rem;
+            border-radius: 6px;
+            border: 1px solid rgba(23, 37, 37, 0.06);
+        }
+
+        .pkg-card__price-box {
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-light);
+            margin-bottom: 1.15rem;
+        }
+
+        .demo-price-tag {
+            display: inline-block;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--orange-accent);
+            margin-bottom: 0.15rem;
+        }
+
+        .pkg-card__price {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+        }
+
+        .pkg-card__price span {
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+
+        .pkg-card__actions {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 0.65rem;
+        }
+
+        .pkg-card__actions .btn {
+            padding: 0.7rem 0.9rem;
+            font-size: 0.8rem;
+        }
+
+        .price-disclaimer {
+            margin-top: 2.25rem;
+            padding: 1.15rem 1.5rem;
+            border-radius: var(--radius-md);
+            background-color: var(--white);
+            border-left: 4px solid var(--teal);
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           11. DESTINATION EXPERIENCES (EDITORIAL MAGAZINE — DEEP NAVY)
+           ========================================================================== */
+        .experiences-section {
+            background-color: var(--deep-navy);
+            color: var(--white);
+        }
+
+        .exp-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+        }
+
+        .exp-card {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            border: 1px solid var(--border-dark);
+        }
+
+        .exp-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            transition: transform 600ms ease;
+        }
+
+        .exp-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .exp-card__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16, 45, 59, 0.12) 20%, rgba(16, 45, 59, 0.95) 100%);
+        }
+
+        .exp-card__content {
+            position: relative;
+            z-index: 2;
+            padding: 2rem 1.75rem;
+        }
+
+        .exp-card__icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: var(--primary-dark);
+            border: 1.5px solid var(--lime-accent);
+            color: var(--lime-accent);
+            display: grid;
+            place-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .exp-card__title {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.65rem;
+        }
+
+        .exp-card__desc {
+            font-size: 0.92rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 1.35rem;
+        }
+
+        /* ==========================================================================
+           12. ABOUT US (WARM WHITE)
+           ========================================================================== */
+        .about-section {
+            background-color: var(--warm-white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        .about-media {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 4 / 4.3;
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .about-media img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .about-media__tag {
+            position: absolute;
+            bottom: 1.25rem;
+            left: 1.25rem;
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 0.85rem 1.25rem;
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--lime-accent);
+        }
+
+        .about-values {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .value-mini-card {
+            background-color: var(--white);
+            padding: 1.25rem 1rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+        }
+
+        .value-mini-card__icon {
+            color: var(--teal);
+            margin-bottom: 0.6rem;
+        }
+
+        .value-mini-card h3 {
+            font-size: 0.95rem;
+            font-weight: 800;
+            margin-bottom: 0.3rem;
+        }
+
+        .value-mini-card p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.45;
+        }
+
+        /* ==========================================================================
+           13. SAMPLE ITINERARY (VERTICAL TIMELINE)
+           ========================================================================== */
+        .itinerary-section {
+            background-color: var(--white);
+        }
+
+        .itinerary-wrap {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .itinerary-sidebar {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 2.25rem;
+            border-radius: var(--radius-lg);
+            position: sticky;
+            top: 6rem;
+        }
+
+        .itinerary-note {
+            margin-top: 1.25rem;
+            padding: 0.9rem 1rem;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.85);
+            border-left: 3px solid var(--lime-accent);
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 2.25rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 11px;
+            top: 8px;
+            bottom: 8px;
+            width: 2px;
+            background: linear-gradient(180deg, var(--teal), var(--lime-accent));
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-bottom: 1.5rem;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -2.25rem;
+            top: 4px;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background-color: var(--white);
+            border: 3px solid var(--teal);
+            display: grid;
+            place-items: center;
+        }
+
+        .timeline-card {
+            background-color: var(--warm-white);
+            padding: 1.15rem 1.35rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+            display: flex;
+            align-items: flex-start;
+            gap: 0.9rem;
+        }
+
+        .timeline-card__icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background-color: rgba(8, 127, 131, 0.12);
+            color: var(--teal);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .timeline-card h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.2rem;
+        }
+
+        .timeline-card p {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           14. FACILITIES & SERVICES
+           ========================================================================== */
+        .facilities-section {
+            background-color: var(--warm-white);
+        }
+
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.25rem;
+        }
+
+        .facility-card {
+            background-color: var(--white);
+            padding: 1.6rem 1.35rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+            transition: transform 260ms ease, border-color 260ms ease, box-shadow 260ms ease;
+        }
+
+        .facility-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--teal);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .facility-card__icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background-color: rgba(8, 127, 131, 0.1);
+            color: var(--teal);
+            display: grid;
+            place-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .facility-card h3 {
+            font-size: 1.02rem;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        .facility-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           15. TRAVEL GALLERY (MASONRY / ASYMMETRIC + LIGHTBOX)
+           ========================================================================== */
+        .gallery-section {
+            background-color: var(--white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 220px;
+            gap: 1.15rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .gallery-item--tall {
+            grid-row: span 2;
+        }
+
+        .gallery-item--wide {
+            grid-column: span 2;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            transition: transform 550ms ease;
+        }
+
+        .gallery-item__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 45%, rgba(7, 59, 58, 0.88) 100%);
+            opacity: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.25rem;
+            color: var(--white);
+            transition: opacity 280ms ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.07);
+        }
+
+        .gallery-item:hover .gallery-item__overlay {
+            opacity: 1;
+        }
+
+        .gallery-item__cat {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--lime-accent);
+        }
+
+        .gallery-item__caption {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        /* ==========================================================================
+           16. WHY CHOOSE US (DEEP TEAL)
+           ========================================================================== */
+        .why-section {
+            background-color: var(--primary-dark);
+            color: var(--white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+        }
+
+        .why-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-lg);
+            padding: 2.25rem 1.85rem;
+            transition: border-color 280ms ease, transform 280ms ease;
+        }
+
+        .why-card:hover {
+            border-color: var(--lime-accent);
+            transform: translateY(-4px);
+        }
+
+        .why-card__icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: rgba(184, 233, 134, 0.15);
+            color: var(--lime-accent);
+            display: grid;
+            place-items: center;
+            margin-bottom: 1.35rem;
+        }
+
+        .why-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.65rem;
+        }
+
+        .why-card p {
+            font-size: 0.94rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* ==========================================================================
+           17. PRICING SUMMARY & FULL INQUIRY FORM (WARM WHITE)
+           ========================================================================== */
+        .pricing-section {
+            background-color: var(--warm-white);
+        }
+
+        .pricing-layout {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 2.25rem;
+            align-items: start;
+        }
+
+        .pricing-table-wrap {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-light);
+            overflow-x: auto;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 540px;
+        }
+
+        .pricing-table th {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 1rem 1.25rem;
+        }
+
+        .pricing-table td {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid var(--border-light);
+            font-size: 0.9rem;
+        }
+
+        .pricing-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .pricing-notes-box {
+            padding: 1.35rem 1.5rem;
+            background-color: var(--white);
+            border-radius: var(--radius-md);
+            margin-top: 1.25rem;
+            border: 1px solid var(--border-light);
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+
+        .pricing-notes-box ul {
+            margin-top: 0.65rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .pricing-notes-box li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .inquiry-card {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .inquiry-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .inquiry-card > p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .form-group--full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-family: var(--font-heading);
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .form-control {
+            width: 100%;
+            min-height: 44px;
+            padding: 0.65rem 0.9rem;
+            border-radius: var(--radius-sm);
+            border: 1.5px solid #DCE3E0;
+            background-color: var(--warm-white);
+            color: var(--text-dark);
+            font-size: 0.9rem;
+            transition: border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--teal);
+            background-color: var(--white);
+            box-shadow: 0 0 0 3px rgba(8, 127, 131, 0.14);
+        }
+
+        textarea.form-control {
+            min-height: 86px;
+            resize: vertical;
+        }
+
+        .form-error {
+            font-size: 0.78rem;
+            color: #C93B2B;
+            display: none;
+            animation: fadeInError 220ms ease;
+        }
+
+        .form-error.is-visible {
+            display: block;
+        }
+
+        .form-feedback {
+            margin-top: 0.9rem;
+            padding: 0.8rem 1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            font-weight: 500;
+            display: none;
+        }
+
+        .form-feedback.is-success {
+            display: block;
+            background-color: rgba(37, 211, 102, 0.14);
+            color: #126932;
+            border: 1px solid rgba(37, 211, 102, 0.35);
+        }
+
+        @keyframes fadeInError {
+            from { opacity: 0; transform: translateY(-3px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ==========================================================================
+           18. HOW TO BOOK & FAQ
+           ========================================================================== */
+        .steps-section {
+            background-color: var(--white);
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+        }
+
+        .step-card {
+            position: relative;
+            background-color: var(--warm-white);
+            padding: 2rem 1.75rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-light);
+        }
+
+        .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: var(--primary-dark);
+            color: var(--lime-accent);
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .step-card h3 {
+            font-size: 1.12rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .step-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* FAQ Accordion */
+        .faq-section {
+            background-color: var(--warm-white);
+        }
+
+        .faq-list {
+            max-width: 820px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .faq-item {
+            background-color: var(--white);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            min-height: 58px;
+            padding: 1.15rem 1.4rem;
+            background: none;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            text-align: left;
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+
+        .faq-question svg {
+            width: 20px;
+            height: 20px;
+            color: var(--teal);
+            flex-shrink: 0;
+            transition: transform 300ms ease;
+        }
+
+        .faq-item.is-open .faq-question svg {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: max-height 340ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease;
+        }
+
+        .faq-item.is-open .faq-answer {
+            max-height: 260px;
+            opacity: 1;
+        }
+
+        .faq-answer__inner {
+            padding: 0 1.4rem 1.35rem;
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(23, 37, 37, 0.05);
+            padding-top: 0.9rem;
+        }
+
+        /* ==========================================================================
+           19. FINAL CTA, LOCATION MAP SECTION & FOOTER
+           ========================================================================== */
+        .final-cta {
+            position: relative;
+            padding: 6rem 0;
+            color: var(--white);
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .final-cta__bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .final-cta__bg img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .final-cta__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(7, 59, 58, 0.9), rgba(16, 45, 59, 0.84));
+        }
+
+        .final-cta__content {
+            position: relative;
+            z-index: 2;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        .final-cta__content h2 {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+            margin-bottom: 1rem;
+        }
+
+        .final-cta__content p {
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.88);
+            margin-bottom: 2rem;
+        }
+
+        .final-cta__tagline {
+            margin-top: 1.25rem;
+            font-family: var(--font-script);
+            font-size: 1.55rem;
+            color: var(--lime-accent);
+        }
+
+        /* Location & Google Maps Preview Section (Above Footer) */
+        .location-section {
+            background-color: var(--warm-white);
+            padding: 4.5rem 0;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .location-card {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-soft);
+            display: grid;
+            grid-template-columns: 0.95fr 1.25fr;
+        }
+
+        .location-card__info {
+            padding: 2.5rem 2.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .location-card__info h2 {
+            font-size: clamp(1.75rem, 3vw, 2.3rem);
+            margin: 0.5rem 0 1rem;
+            color: var(--primary-dark);
+        }
+
+        .location-detail-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 1.25rem 0 1.75rem;
+        }
+
+        .location-detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+            font-size: 0.92rem;
+            color: var(--text-dark);
+        }
+
+        .location-detail-item__icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background-color: rgba(8, 127, 131, 0.1);
+            color: var(--teal);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .location-card__map {
+            min-height: 360px;
+            background-color: #E6ECEA;
+            position: relative;
+        }
+
+        .location-card__map iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 360px;
+            border: 0;
+            display: block;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--deep-navy);
+            color: rgba(255, 255, 255, 0.82);
+            padding: 4.5rem 0 2rem;
+        }
+
+        .footer__grid {
+            display: grid;
+            grid-template-columns: 1.45fr 0.9fr 1fr 1.35fr;
+            gap: 2.5rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .footer h4 {
+            color: var(--white);
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 1.25rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--lime-accent);
+        }
+
+        /* Circular Social / CTA Buttons in Footer Brand Column */
+        .footer-social-circles {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.35rem;
+        }
+
+        .social-circle-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.09);
+            border: 1.5px solid rgba(255, 255, 255, 0.18);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            transition: transform 240ms ease, background-color 240ms ease, border-color 240ms ease, color 240ms ease;
+        }
+
+        .social-circle-btn:hover {
+            background-color: var(--lime-accent);
+            border-color: var(--lime-accent);
+            color: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        .social-circle-btn--wa:hover {
+            background-color: var(--whatsapp);
+            border-color: var(--whatsapp);
+            color: var(--white);
+        }
+
+        /* Clean & Structured Footer Contact List */
+        .footer-contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .footer-contact-item {
+            display: grid;
+            grid-template-columns: 32px 1fr;
+            align-items: start;
+            gap: 0.75rem;
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+
+        .footer-contact-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background-color: rgba(184, 233, 134, 0.12);
+            color: var(--lime-accent);
+            display: grid;
+            place-items: center;
+            margin-top: 1px;
+        }
+
+        .footer-contact-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-contact-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.55);
+            margin-bottom: 0.1rem;
+        }
+
+        .footer-contact-value {
+            color: rgba(255, 255, 255, 0.92);
+            transition: color 220ms ease;
+        }
+
+        a.footer-contact-value:hover {
+            color: var(--lime-accent);
+        }
+
+        .footer__bottom {
+            padding-top: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.84rem;
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        .footer__dev-link {
+            color: var(--lime-accent);
+            font-weight: 600;
+            transition: opacity 220ms ease;
+        }
+
+        .footer__dev-link:hover {
+            opacity: 0.85;
+            text-decoration: underline;
+        }
+
+        /* ==========================================================================
+           20. MODALS (PACKAGE DETAIL & GALLERY LIGHTBOX) & FLOATING WHATSAPP
+           ========================================================================== */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background-color: rgba(7, 32, 32, 0.78);
+            backdrop-filter: blur(6px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 280ms ease, visibility 280ms ease;
+        }
+
+        .modal-backdrop.is-open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-box {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            width: 100%;
+            max-width: 740px;
+            max-height: 90dvh;
+            overflow-y: auto;
+            position: relative;
+            transform: scale(0.95) translateY(10px);
+            transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+            box-shadow: 0 28px 64px rgba(0, 0, 0, 0.35);
+        }
+
+        .modal-backdrop.is-open .modal-box {
+            transform: scale(1) translateY(0);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            z-index: 10;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: none;
+            background-color: rgba(7, 59, 58, 0.85);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            transition: background-color 220ms ease;
+        }
+
+        .modal-close:hover {
+            background-color: var(--primary-dark);
+        }
+
+        .modal-hero {
+            position: relative;
+            height: 250px;
+        }
+
+        .modal-hero img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .modal-hero__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 30%, rgba(7, 59, 58, 0.9) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem 2rem;
+            color: var(--white);
+        }
+
+        .modal-body {
+            padding: 1.75rem 2rem 2rem;
+        }
+
+        .modal-meta-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.85rem;
+            background-color: var(--warm-white);
+            padding: 1rem;
+            border-radius: var(--radius-md);
+            margin-bottom: 1.35rem;
+        }
+
+        .modal-meta-item span {
+            display: block;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-muted);
+        }
+
+        .modal-meta-item strong {
+            font-size: 0.92rem;
+            color: var(--text-dark);
+        }
+
+        .modal-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+            margin: 1.35rem 0;
+        }
+
+        .modal-list-box {
+            background-color: var(--warm-white);
+            padding: 1.15rem;
+            border-radius: var(--radius-md);
+        }
+
+        .modal-list-box h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.65rem;
+            color: var(--primary-dark);
+        }
+
+        .modal-list-box ul {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+            font-size: 0.85rem;
+        }
+
+        .modal-list-box li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.45rem;
+        }
+
+        /* Lightbox */
+        .lightbox-box {
+            position: relative;
+            max-width: 920px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-img {
+            max-height: 76dvh;
+            width: auto;
+            border-radius: var(--radius-md);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .lightbox-caption {
+            margin-top: 0.9rem;
+            color: var(--white);
+            text-align: center;
+            font-family: var(--font-heading);
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(7, 59, 58, 0.85);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+        }
+
+        .lightbox-prev { left: 0.75rem; }
+        .lightbox-next { right: 0.75rem; }
+
+        /* Floating WhatsApp */
+        .floating-wa {
+            position: fixed;
+            bottom: 1.35rem;
+            right: 1.35rem;
+            z-index: 950;
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .floating-wa__tooltip {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.5rem 0.9rem;
+            border-radius: var(--radius-pill);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            transform: translateX(8px);
+            pointer-events: none;
+            transition: opacity 240ms ease, transform 240ms ease;
+        }
+
+        .floating-wa:hover .floating-wa__tooltip {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .floating-wa__btn {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background-color: var(--whatsapp);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42);
+            transition: transform 260ms ease, background-color 260ms ease;
+            animation: waSubtlePulse 3.2s infinite;
+        }
+
+        .floating-wa__btn:hover {
+            background-color: var(--whatsapp-hover);
+            transform: translateY(-3px) scale(1.05);
+        }
+
+        @keyframes waSubtlePulse {
+            0%, 100% { box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42); }
+            50% { box-shadow: 0 10px 36px rgba(37, 211, 102, 0.68); }
+        }
+
+        /* ==========================================================================
+           21. SCROLL REVEAL UTILITIES
+           ========================================================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+                        transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==========================================================================
+           22. RESPONSIVE BREAKPOINTS (TABLET & MOBILE)
+           ========================================================================== */
+        @media (max-width: 1100px) {
+            .nav-links,
+            .nav-actions .btn {
+                display: none;
+            }
+
+            .hamburger-btn {
+                display: flex;
+            }
+
+            .inquiry-bar__form {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .inquiry-bar__form .btn {
+                grid-column: 1 / -1;
+            }
+
+            .destinations-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .packages-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .facilities-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .location-card {
+                grid-template-columns: 1fr;
+            }
+
+            .footer__grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 820px) {
+            .section-padding {
+                padding: 4rem 0;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 7.5rem 0 6rem;
+            }
+
+            .hero__grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero__badge-wrap {
+                align-items: flex-start;
+                margin-top: 0.75rem;
+            }
+
+            .scroll-indicator {
+                display: none;
+            }
+
+            .trust-bar__grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .exp-grid,
+            .about-grid,
+            .itinerary-wrap,
+            .why-grid,
+            .pricing-layout,
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .itinerary-sidebar {
+                position: static;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-auto-rows: 190px;
+            }
+
+            .modal-lists,
+            .modal-meta-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .container {
+                padding: 0 1.1rem;
+            }
+
+            .inquiry-bar-section {
+                margin-top: -2.4rem;
+            }
+
+            .inquiry-bar__form {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-bar__grid,
+            .destinations-grid,
+            .packages-grid,
+            .about-values,
+            .facilities-grid,
+            .form-grid,
+            .footer__grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                grid-auto-rows: 220px;
+            }
+
+            .gallery-item--tall,
+            .gallery-item--wide {
+                grid-row: span 1;
+                grid-column: span 1;
+            }
+
+            .pkg-card__actions {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-wa__tooltip {
+                display: none;
+            }
+        }
+
+        /* ==========================================================================
+           23. REDUCED MOTION SUPPORT
+           ========================================================================== */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+
+            .hero__bg img {
+                transform: none;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ======================================================================
+         PAGE LOADING SCREEN
+         ====================================================================== -->
+    <div id="pageLoader" class="loader-screen" aria-hidden="true">
+        <div class="loader-logo">
+            <img src="gambarasset/logo.webp" alt="Logo Nusantara Journey" width="36" height="36" style="border-radius:8px;">
+            <span>NUSANTARA JOURNEY</span>
+        </div>
+        <div class="loader-bar-wrap">
+            <div class="loader-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         1. STICKY NAVIGATION (BAHASA INDONESIA & LOGO 1:1 PNG)
+         ====================================================================== -->
+    <header id="navbar" class="navbar">
+        <div class="container navbar__inner">
+            <a href="#home" class="brand-logo" aria-label="Beranda Nusantara Journey">
+                <div class="brand-logo__mark">
+                    <img
+                        src="gambarasset/logo.webp"
+                        alt="Logo Nusantara Journey"
+                        width="42"
+                        height="42"
+                    >
+                </div>
+                <div class="brand-logo__text">
+                    <span class="brand-logo__name">NUSANTARA JOURNEY</span>
+                    <span class="brand-logo__sub">Jelajahi Lebih. Rasakan Melampaui.</span>
+                </div>
+            </a>
+
+            <nav aria-label="Navigasi Utama">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link is-active">Beranda</a></li>
+                    <li><a href="#destinations" class="nav-link">Destinasi</a></li>
+                    <li><a href="#packages" class="nav-link">Paket Wisata</a></li>
+                    <li><a href="#about" class="nav-link">Tentang Kami</a></li>
+                    <li><a href="#contact" class="nav-link">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#" data-wa-context="hero" class="btn btn--lime">
+                    <span>Rencanakan Perjalanan</span>
+                    <i data-lucide="arrow-right" class="arrow-icon"></i>
+                </a>
+                <button id="hamburgerBtn" class="hamburger-btn" aria-label="Buka Menu" aria-expanded="false">
+                    <i data-lucide="menu" width="22" height="22"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileOverlay" class="mobile-overlay"></div>
+    <aside id="mobileDrawer" class="mobile-drawer" aria-label="Menu Mobile">
+        <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+                <span style="color:var(--lime-accent); font-family:var(--font-heading); font-weight:800; letter-spacing:0.1em; font-size:0.85rem;">MENU NAVIGASI</span>
+                <button id="closeMobileBtn" class="hamburger-btn" style="display:flex;" aria-label="Tutup Menu">
+                    <i data-lucide="x" width="20" height="20"></i>
+                </button>
+            </div>
+            <ul class="mobile-drawer__links">
+                <li><a href="#home" class="mobile-drawer__link">Beranda</a></li>
+                <li><a href="#destinations" class="mobile-drawer__link">Destinasi</a></li>
+                <li><a href="#packages" class="mobile-drawer__link">Paket Wisata</a></li>
+                <li><a href="#about" class="mobile-drawer__link">Tentang Kami</a></li>
+                <li><a href="#contact" class="mobile-drawer__link">Kontak</a></li>
+            </ul>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <a href="#" data-wa-context="hero" class="btn btn--whatsapp" style="width:100%;">
+                <i data-lucide="message-circle"></i>
+                <span>Konsultasi WhatsApp</span>
+            </a>
+        </div>
+    </aside>
+
+    <main>
+        <!-- ======================================================================
+             2. HERO SECTION — GAMBAR DINAMIS SESUAI DESTINASI TUJUAN
+             ====================================================================== -->
+        <section id="home" class="hero">
+            <div class="hero__bg">
+                <img
+                    id="heroBgImg"
+                    src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=1920&q=85"
+                    alt="Panorama gugusan pulau karst dan perairan biru jernih Raja Ampat, Papua Barat Daya"
+                    loading="eager"
+                    fetchpriority="high"
+                    onerror="this.src='https://placehold.co/1920x1080/073B3A/B8E986?text=Raja+Ampat+Nusantara+Journey'"
+                >
+                <div class="hero__overlay"></div>
+            </div>
+
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <span class="eyebrow eyebrow--lime hero__eyebrow">TEMUKAN • JELAJAHI • RASAKAN</span>
+                    <h1 class="hero__title">
+                        Setiap Perjalanan Punya <span class="highlight-story">Kisah</span> yang Layak Dijelajahi.
+                    </h1>
+                    <p class="hero__sub">
+                        Temukan keindahan Indonesia melalui perjalanan yang dirancang untuk menghadirkan pengalaman baru, destinasi istimewa, dan momen yang berkesan.
+                    </p>
+                    <p class="hero__note">
+                        Mulai dari open trip hingga private journey, temukan perjalanan yang sesuai dengan rencana liburanmu.
+                    </p>
+                    <div class="hero__ctas">
+                        <a href="#packages" class="btn btn--lime">
+                            <span>JELAJAHI PAKET</span>
+                            <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </a>
+                        <a href="#" data-wa-context="hero" class="btn btn--whatsapp">
+                            <i data-lucide="message-circle"></i>
+                            <span>RENCANAKAN PERJALANAN</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__badge-wrap">
+                    <div class="hero__location-card">
+                        <div class="hero__location-pin">
+                            <i data-lucide="map-pin" width="20" height="20"></i>
+                        </div>
+                        <div>
+                            <div id="heroLocTitle" class="hero__location-title">RAJA AMPAT</div>
+                            <div id="heroLocSub" class="hero__location-sub">Papua Barat Daya, Indonesia</div>
+                        </div>
+                    </div>
+                    <div id="heroDots" class="hero__dots" aria-label="Pilih Destinasi Hero"></div>
+                </div>
+            </div>
+
+            <a href="#inquiry-bar" class="scroll-indicator" aria-label="Gulir ke bawah">
+                <span>Gulir</span>
+                <i data-lucide="chevron-down" width="18" height="18"></i>
+            </a>
+        </section>
+
+        <!-- ======================================================================
+             3. TRAVEL INQUIRY BAR
+             ====================================================================== -->
+        <section id="inquiry-bar" class="inquiry-bar-section" aria-label="Pencarian Cepat Rencana Perjalanan">
+            <div class="container">
+                <div class="inquiry-bar">
+                    <form id="quickInquiryForm" class="inquiry-bar__form" novalidate>
+                        <div class="bar-field">
+                            <label for="quickDest"><i data-lucide="map-pin"></i> Destination</label>
+                            <select id="quickDest" class="bar-input" required>
+                                <option value="Raja Ampat">Raja Ampat, Papua Barat Daya</option>
+                                <option value="Bali">Bali, Indonesia</option>
+                                <option value="Bromo">Bromo, Jawa Timur</option>
+                                <option value="Labuan Bajo">Labuan Bajo, NTT</option>
+                                <option value="Yogyakarta">Yogyakarta, DIY</option>
+                                <option value="Lombok">Lombok, NTB</option>
+                                <option value="Destinasi Custom Indonesia">Destinasi Lainnya (Custom)</option>
+                            </select>
+                        </div>
+
+                        <div class="bar-field">
+                            <label for="quickDate"><i data-lucide="calendar"></i> Departure Date</label>
+                            <input type="date" id="quickDate" class="bar-input" required>
+                        </div>
+
+                        <div class="bar-field">
+                            <label for="quickTravelers"><i data-lucide="users"></i> Travelers</label>
+                            <input type="number" id="quickTravelers" class="bar-input" min="1" max="100" value="2" placeholder="Jumlah peserta" required>
+                        </div>
+
+                        <div class="bar-field">
+                            <label for="quickType"><i data-lucide="compass"></i> Trip Type</label>
+                            <select id="quickType" class="bar-input">
+                                <option value="Private Trip">Private Trip</option>
+                                <option value="Open Trip">Open Trip</option>
+                                <option value="Family Holiday">Family Holiday</option>
+                                <option value="Group Tour">Group Tour</option>
+                                <option value="Corporate Gathering">Corporate Gathering</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn--whatsapp">
+                            <span>FIND YOUR JOURNEY</span>
+                            <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             4. TRUST / VALUE BAR
+             ====================================================================== -->
+        <section class="trust-bar" aria-label="Keunggulan Layanan Nusantara Journey">
+            <div class="container">
+                <div class="trust-bar__grid reveal">
+                    <div class="trust-item">
+                        <div class="trust-item__icon"><i data-lucide="sliders"></i></div>
+                        <div>
+                            <div class="trust-item__title">Flexible Trip Planning</div>
+                            <div class="trust-item__sub">Jadwal & rute dapat disesuaikan</div>
+                        </div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-item__icon"><i data-lucide="map"></i></div>
+                        <div>
+                            <div class="trust-item__title">Curated Destinations</div>
+                            <div class="trust-item__sub">Pilihan destinasi terbaik Nusantara</div>
+                        </div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-item__icon"><i data-lucide="file-check-2"></i></div>
+                        <div>
+                            <div class="trust-item__title">Clear Package Information</div>
+                            <div class="trust-item__sub">Detail fasilitas dijelaskan transparan</div>
+                        </div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-item__icon"><i data-lucide="message-square"></i></div>
+                        <div>
+                            <div class="trust-item__title">Personal Travel Consultation</div>
+                            <div class="trust-item__sub">Diskusi langsung via WhatsApp</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             5. POPULAR DESTINATIONS (DEEP TEAL)
+             ====================================================================== -->
+        <section id="destinations" class="destinations-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow eyebrow--lime">EXPLORE INDONESIA</span>
+                    <h2 class="editorial-title">Beautiful Places. Unforgettable Stories.</h2>
+                    <p>Dari pantai tropis hingga lanskap pegunungan, temukan destinasi yang layak masuk daftar perjalanan berikutnya.</p>
+                </div>
+
+                <div class="destinations-grid">
+                    <!-- Card 1: Raja Ampat -->
+                    <article class="dest-card reveal" data-dest-wa="Raja Ampat, Papua Barat Daya" data-hero-key="Raja Ampat">
+                        <img
+                            src="gambarasset/gambar1_converted.webp"
+                            alt="Gugusan pulau Piaynemo di Raja Ampat, Papua Barat Daya"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/600x800/087F83/FFFFFF?text=Raja+Ampat'"
+                        >
+                        <div class="dest-card__overlay"></div>
+                        <div class="dest-card__body">
+                            <span class="dest-card__loc"><i data-lucide="map-pin" width="13" height="13"></i> Papua Barat Daya</span>
+                            <div class="dest-card__title-row">
+                                <h3 class="dest-card__title">Raja Ampat</h3>
+                                <span class="dest-card__arrow"><i data-lucide="arrow-up-right" width="18" height="18"></i></span>
+                            </div>
+                            <p class="dest-card__desc">Gugusan pulau karst, laguna biru jernih, dan kekayaan bahari kelas dunia.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Labuan Bajo -->
+                    <article class="dest-card reveal" data-dest-wa="Labuan Bajo, Nusa Tenggara Timur" data-hero-key="Labuan Bajo">
+                        <img
+                            src="gambarasset/hero1_converted.webp"
+                            alt="Panorama perbukitan dan teluk Pulau Padar di Labuan Bajo, NTT"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/600x800/087F83/FFFFFF?text=Labuan+Bajo'"
+                        >
+                        <div class="dest-card__overlay"></div>
+                        <div class="dest-card__body">
+                            <span class="dest-card__loc"><i data-lucide="map-pin" width="13" height="13"></i> Nusa Tenggara Timur</span>
+                            <div class="dest-card__title-row">
+                                <h3 class="dest-card__title">Labuan Bajo</h3>
+                                <span class="dest-card__arrow"><i data-lucide="arrow-up-right" width="18" height="18"></i></span>
+                            </div>
+                            <p class="dest-card__desc">Pelayaran eksotis menyusuri Pulau Padar, Pink Beach, dan Taman Nasional Komodo.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Bali -->
+                    <article class="dest-card reveal" data-dest-wa="Bali, Indonesia" data-hero-key="Bali">
+                        <img
+                            src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80"
+                            alt="Tebing pesisir dan pura ikonik di pulau Bali, Indonesia"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/600x800/087F83/FFFFFF?text=Bali+Indonesia'"
+                        >
+                        <div class="dest-card__overlay"></div>
+                        <div class="dest-card__body">
+                            <span class="dest-card__loc"><i data-lucide="map-pin" width="13" height="13"></i> Indonesia</span>
+                            <div class="dest-card__title-row">
+                                <h3 class="dest-card__title">Bali</h3>
+                                <span class="dest-card__arrow"><i data-lucide="arrow-up-right" width="18" height="18"></i></span>
+                            </div>
+                            <p class="dest-card__desc">Perpaduan harmonis pantai tropis, tebing samudra, dan warisan budaya yang hidup.</p>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: Bromo -->
+                    <article class="dest-card reveal" data-dest-wa="Bromo, Jawa Timur" data-hero-key="Bromo">
+                        <img
+                            src="gambarasset/gambar2_converted.webp"
+                            alt="Pemandangan matahari terbit di kawasan Gunung Bromo, Jawa Timur"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/600x800/087F83/FFFFFF?text=Bromo+Jawa+Timur'"
+                        >
+                        <div class="dest-card__overlay"></div>
+                        <div class="dest-card__body">
+                            <span class="dest-card__loc"><i data-lucide="map-pin" width="13" height="13"></i> Jawa Timur</span>
+                            <div class="dest-card__title-row">
+                                <h3 class="dest-card__title">Bromo</h3>
+                                <span class="dest-card__arrow"><i data-lucide="arrow-up-right" width="18" height="18"></i></span>
+                            </div>
+                            <p class="dest-card__desc">Pesona matahari terbit di atas kaldera pegunungan dan hamparan lautan pasir.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             6. TOUR PACKAGES CATALOG (WARM WHITE)
+             ====================================================================== -->
+        <section id="packages" class="packages-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow eyebrow--teal">CHOOSE YOUR JOURNEY</span>
+                    <h2 class="editorial-title">Find The Perfect Trip For You.</h2>
+                    <p>Pilihan perjalanan untuk setiap gaya liburan, mulai dari petualangan alam hingga eksplorasi budaya.</p>
+                </div>
+
+                <!-- Interactive Filter Buttons -->
+                <div class="filter-bar reveal" role="tablist" aria-label="Filter Paket Wisata">
+                    <button type="button" class="filter-btn is-active" data-filter="all">All Packages</button>
+                    <button type="button" class="filter-btn" data-filter="open">Open Trip</button>
+                    <button type="button" class="filter-btn" data-filter="private">Private Trip</button>
+                    <button type="button" class="filter-btn" data-filter="nature">Nature</button>
+                    <button type="button" class="filter-btn" data-filter="cultural">Cultural</button>
+                </div>
+
+                <!-- Dynamic Packages Grid -->
+                <div id="packagesGrid" class="packages-grid"></div>
+
+                <div class="price-disclaimer reveal">
+                    <strong>Catatan Estimasi Harga Demo:</strong> Harga dapat berubah berdasarkan periode perjalanan, jumlah peserta, tipe akomodasi, transportasi, serta ketersediaan layanan. Hubungi tim kami untuk mendapatkan penawaran final.
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             7. DESTINATION EXPERIENCES (DEEP NAVY)
+             ====================================================================== -->
+        <section id="experiences" class="experiences-section section-padding">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow eyebrow--lime">CURATED STYLES</span>
+                    <h2 class="editorial-title">Travel Your Way.</h2>
+                    <p>Sesuaikan karakter perjalanan dengan ritme dan minat eksplorasimu bersama tim Nusantara Journey.</p>
+                </div>
+
+                <div class="exp-grid">
+                    <!-- Adventure -->
+                    <article class="exp-card reveal">
+                        <img
+                            src="https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=800&q=80"
+                            alt="Petualangan mendaki dan lanskap pegunungan Bromo Indonesia"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/600x800/073B3A/FFFFFF?text=Adventure'"
+                        >
+                        <div class="exp-card__overlay"></div>
+                        <div class="exp-card__content">
+                            <div class="exp-card__icon"><i data-lucide="mountain"></i></div>
+                            <h3 class="exp-card__title">ADVENTURE</h3>
+                            <p class="exp-card__desc">Jelajahi lanskap alam, pegunungan, dan tempat-tempat menakjubkan untuk pengalaman penuh petualangan.</p>
+                            <a href="#" data-wa-exp="Adventure" class="btn btn--lime">
+                                <span>EXPLORE EXPERIENCE</span>
+                                <i data-lucide="arrow-right" class="arrow-icon"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Relaxation -->
+                    <article class="exp-card reveal">
+                        <img
+                            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                            alt="Pantai tropis berpasir putih dengan air laut biru jernih di Bali dan Lombok"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/600x800/073B3A/FFFFFF?text=Relaxation'"
+                        >
+                        <div class="exp-card__overlay"></div>
+                        <div class="exp-card__content">
+                            <div class="exp-card__icon"><i data-lucide="sun"></i></div>
+                            <h3 class="exp-card__title">RELAXATION</h3>
+                            <p class="exp-card__desc">Nikmati suasana pantai, waktu santai, dan momen istirahat jauh dari rutinitas.</p>
+                            <a href="#" data-wa-exp="Relaxation" class="btn btn--lime">
+                                <span>EXPLORE EXPERIENCE</span>
+                                <i data-lucide="arrow-right" class="arrow-icon"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Culture -->
+                    <article class="exp-card reveal">
+                        <img
+                            src="gambarasset/gambar6_converted.webp"
+                            alt="Arsitektur bersejarah Candi Prambanan di Yogyakarta"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/600x800/073B3A/FFFFFF?text=Culture'"
+                        >
+                        <div class="exp-card__overlay"></div>
+                        <div class="exp-card__content">
+                            <div class="exp-card__icon"><i data-lucide="landmark"></i></div>
+                            <h3 class="exp-card__title">CULTURE</h3>
+                            <p class="exp-card__desc">Kenali kekayaan budaya Indonesia melalui perjalanan yang penuh cerita dan pengalaman lokal.</p>
+                            <a href="#" data-wa-exp="Culture" class="btn btn--lime">
+                                <span>EXPLORE EXPERIENCE</span>
+                                <i data-lucide="arrow-right" class="arrow-icon"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             8. ABOUT US (WARM WHITE)
+             ====================================================================== -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-media reveal">
+                        <img
+                            src="gambarasset/gambar7.webp"
+                            alt="Lanskap perairan dan pegunungan tropis Indonesia"
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/800x860/073B3A/FFFFFF?text=Nusantara+Journey'"
+                        >
+                        <div class="about-media__tag">
+                            <div style="font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--lime-accent); font-weight:700;">BOGOR • SELURUH INDONESIA</div>
+                            <div style="font-family:var(--font-heading); font-weight:700; font-size:0.95rem;">Travel Agency & Tour Operator</div>
+                        </div>
+                    </div>
+
+                    <div class="reveal">
+                        <span class="eyebrow eyebrow--teal">ABOUT NUSANTARA JOURNEY</span>
+                        <h2 class="editorial-title" style="font-size: clamp(2rem, 3.8vw, 2.85rem); margin: 0.65rem 0 1.15rem;">
+                            More Than Destinations, We Create Experiences.
+                        </h2>
+                        <p style="font-size: 1.05rem; color: var(--text-dark); margin-bottom: 1rem;">
+                            Nusantara Journey hadir sebagai travel agency yang membantu merencanakan perjalanan wisata dengan pilihan destinasi, informasi paket, dan konsultasi sesuai kebutuhan perjalanan.
+                        </p>
+                        <p style="font-size: 0.96rem; color: var(--text-muted);">
+                            Kami melayani kebutuhan perjalanan untuk individu, pasangan, keluarga, komunitas, perusahaan, hingga wisatawan mancanegara yang ingin menjelajahi kekayaan alam dan budaya Indonesia dengan perencanaan yang terstruktur.
+                        </p>
+
+                        <div class="about-values">
+                            <div class="value-mini-card">
+                                <div class="value-mini-card__icon"><i data-lucide="compass" width="22" height="22"></i></div>
+                                <h3>Thoughtful Planning</h3>
+                                <p>Rangkaian rute disusun rapi agar waktu liburan terasa nyaman dan efektif.</p>
+                            </div>
+                            <div class="value-mini-card">
+                                <div class="value-mini-card__icon"><i data-lucide="git-branch" width="22" height="22"></i></div>
+                                <h3>Flexible Travel</h3>
+                                <p>Tersedia opsi open trip, private trip, maupun custom itinerary.</p>
+                            </div>
+                            <div class="value-mini-card">
+                                <div class="value-mini-card__icon"><i data-lucide="sparkles" width="22" height="22"></i></div>
+                                <h3>Memorable Experiences</h3>
+                                <p>Menghadirkan perspektif baru di setiap sudut destinasi Nusantara.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             9. SAMPLE ITINERARY (BROMO SUNRISE EXPERIENCE)
+             ====================================================================== -->
+        <section id="itinerary" class="itinerary-section section-padding">
+            <div class="container">
+                <div class="itinerary-wrap">
+                    <div class="itinerary-sidebar reveal">
+                        <span class="eyebrow eyebrow--lime">SAMPLE JOURNEY FLOW</span>
+                        <h2 class="editorial-title" style="font-size: clamp(1.9rem, 3.2vw, 2.5rem); margin: 0.6rem 0 1rem;">
+                            Your Journey, Planned With Purpose.
+                        </h2>
+                        <p style="font-size:0.94rem; color:rgba(255,255,255,0.85); margin-bottom:1.25rem;">
+                            Contoh gambaran alur kegiatan untuk paket <strong>Bromo Sunrise Experience (Day 01)</strong>.
+                        </p>
+                        <a href="#" data-wa-context="itinerary" class="btn btn--lime" style="width:100%;">
+                            <span>MINTA DETAIL ITINERARY</span>
+                            <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </a>
+                        <div class="itinerary-note">
+                            <strong>CONTOH RANGKAIAN PERJALANAN.</strong> Waktu dan urutan kegiatan mengikuti kondisi lapangan serta konfirmasi operator.
+                        </div>
+                    </div>
+
+                    <div>
+                        <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:1.5rem;" class="reveal">
+                            <span class="badge-pill badge-pill--type">DAY 01</span>
+                            <span style="font-family:var(--font-heading); font-weight:700; color:var(--primary-dark);">Bromo Sunrise Experience</span>
+                        </div>
+
+                        <div class="timeline">
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="map-pin" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Titik Kumpul di Malang</h3>
+                                        <p>Penjemputan peserta sesuai titik kumpul yang telah disepakati bersama koordinator.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="navigation" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Perjalanan Menuju Kawasan Bromo</h3>
+                                        <p>Perjalanan darat menuju gerbang kawasan Taman Nasional Bromo Tengger Semeru.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="car" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Perpindahan Menggunakan Jeep Wisata</h3>
+                                        <p>Berganti armada menggunakan jeep 4WD khusus medan pegunungan Bromo bersama guide lokal.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="sunrise" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Menikmati Sunrise di Penanjakan</h3>
+                                        <p>Menyaksikan panorama matahari terbit dengan latar gugusan Gunung Bromo, Batok, dan Semeru.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="compass" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Kunjungan ke Lautan Pasir</h3>
+                                        <p>Melintasi hamparan kaldera pasir luas dan berfoto dengan latar lanskap vulkanik.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="mountain" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Eksplorasi Kawah Bromo</h3>
+                                        <p>Perjalanan menuju area bibir Kawah Bromo untuk melihat kawah aktif secara langsung.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="trees" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Kunjungan Bukit Teletubbies</h3>
+                                        <p>Menikmati hamparan perbukitan hijau savana Bromo apabila kondisi cuaca dan jalur memungkinkan.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card__icon"><i data-lucide="home" width="18" height="18"></i></div>
+                                    <div>
+                                        <h3>Kembali ke Malang</h3>
+                                        <p>Perjalanan kembali menuju titik pengantaran awal di Malang dan rangkaian trip selesai.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             10. FACILITIES & SERVICES
+             ====================================================================== -->
+        <section class="facilities-section section-padding">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow eyebrow--teal">OUR SERVICES & SUPPORT</span>
+                    <h2 class="editorial-title">Everything You Need For A Better Journey.</h2>
+                    <p>Dukungan layanan perjalanan menyeluruh. Ketersediaan fasilitas menyesuaikan paket wisata yang dipilih.</p>
+                </div>
+
+                <div class="facilities-grid">
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="bus"></i></div>
+                        <h3>Tourist Transportation</h3>
+                        <p>Armada transportasi wisata nyaman untuk mobilitas darat maupun laut selama program.</p>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="bed-double"></i></div>
+                        <h3>Accommodation</h3>
+                        <p>Pilihan penginapan atau kabin kapal sesuai kelas paket dan preferensi peserta.</p>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="user-check"></i></div>
+                        <h3>Local Guide</h3>
+                        <p>Pendampingan pemandu lokal yang memahami rute, budaya, serta kondisi destinasi.</p>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="map-pinned"></i></div>
+                        <h3>Custom Itinerary</h3>
+                        <p>Penyusunan rencana perjalanan khusus menyesuaikan durasi, minat, dan anggaran.</p>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="users"></i></div>
+                        <h3>Group Trip</h3>
+                        <p>Koordinasi perjalanan rombongan komunitas, keluarga besar, maupun gathering perusahaan.</p>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="heart-handshake"></i></div>
+                        <h3>Private Trip</h3>
+                        <p>Perjalanan eksklusif hanya bersama orang terdekat tanpa digabung dengan peserta lain.</p>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="plane-landing"></i></div>
+                        <h3>Airport Transfer</h3>
+                        <p>Layanan antar-jemput bandara menuju hotel atau titik awal keberangkatan wisata.</p>
+                    </div>
+                    <div class="facility-card reveal">
+                        <div class="facility-card__icon"><i data-lucide="headphones"></i></div>
+                        <h3>Travel Consultation</h3>
+                        <p>Konsultasi langsung sebelum booking untuk memastikan detail kebutuhan terpenuhi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             11. TRAVEL GALLERY + LIGHTBOX
+             ====================================================================== -->
+        <section class="gallery-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow eyebrow--teal">VISUAL ARCHIVE</span>
+                    <h2 class="editorial-title">Moments Worth Remembering.</h2>
+                    <p>Ilustrasi keindahan lanskap alam, pesisir tropis, dan warisan budaya dari berbagai destinasi Indonesia.</p>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item gallery-item--tall reveal" data-index="0">
+                        <img src="gambarasset/gambar1_converted.webp" alt="Ilustrasi destinasi gugusan pulau Raja Ampat" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <span class="gallery-item__cat">Destinations</span>
+                            <span class="gallery-item__caption">Piaynemo, Raja Ampat</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=800&q=80" alt="Ilustrasi lanskap pegunungan Bromo saat matahari terbit" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <span class="gallery-item__cat">Nature</span>
+                            <span class="gallery-item__caption">Kaldera Bromo, Jawa Timur</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Ilustrasi pesisir tebing dan pantai di Bali" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <span class="gallery-item__cat">Beach</span>
+                            <span class="gallery-item__caption">Pesisir Selatan Bali</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item gallery-item--tall reveal" data-index="3">
+                        <img src="gambarasset/hero1_converted.webp" alt="Ilustrasi teluk Pulau Padar di Labuan Bajo" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <span class="gallery-item__cat">Travel Moments</span>
+                            <span class="gallery-item__caption">Pulau Padar, Labuan Bajo</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item gallery-item--wide reveal" data-index="4">
+                        <img src="https://images.unsplash.com/photo-1584810359583-96fc3448beaa?auto=format&fit=crop&w=1000&q=80" alt="Ilustrasi kompleks Candi Prambanan di Yogyakarta" loading="lazy">
+                        <div class="gallery-item__overlay">
+                            <span class="gallery-item__cat">Culture</span>
+                            <span class="gallery-item__caption">Candi Prambanan, Yogyakarta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             12. WHY CHOOSE US (DEEP TEAL)
+             ====================================================================== -->
+        <section class="why-section section-padding">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow eyebrow--lime">OUR COMMITMENT</span>
+                    <h2 class="editorial-title">Travel With Clarity. Explore With Confidence.</h2>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-card__icon"><i data-lucide="file-text"></i></div>
+                        <h3>Clear Travel Information</h3>
+                        <p>Informasi durasi, rangkaian destinasi, fasilitas termasuk, serta biaya tambahan dijelaskan secara terstruktur sejak awal sebelum konfirmasi.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-card__icon"><i data-lucide="settings-2"></i></div>
+                        <h3>Flexible Travel Options</h3>
+                        <p>Pilihan perjalanan yang dapat disesuaikan dengan gaya liburanmu, mulai dari open trip terjadwal hingga private dan corporate trip.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-card__icon"><i data-lucide="message-circle"></i></div>
+                        <h3>Easy Consultation</h3>
+                        <p>Diskusikan pilihan destinasi, tanggal keberangkatan, jumlah peserta, dan estimasi anggaran secara praktis melalui WhatsApp.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             13. PRICING & BOOKING INQUIRY FORM
+             ====================================================================== -->
+        <section id="pricing" class="pricing-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow eyebrow--teal">TRANSPARENT OVERVIEW</span>
+                    <h2 class="editorial-title">Your Next Adventure Starts Here.</h2>
+                    <p>Pilih perjalanan yang sesuai dengan kebutuhan dan anggaran. Tim kami dapat membantu memberikan penawaran berdasarkan detail perjalanan.</p>
+                </div>
+
+                <div class="pricing-layout">
+                    <!-- Pricing Table Summary -->
+                    <div class="reveal">
+                        <div class="pricing-table-wrap">
+                            <table class="pricing-table">
+                                <thead>
+                                    <tr>
+                                        <th>Paket Wisata</th>
+                                        <th>Durasi & Jenis</th>
+                                        <th>Min. Peserta</th>
+                                        <th>Estimasi Harga Demo</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Bali Tropical Escape</strong></td>
+                                        <td>3H 2M • Private Trip</td>
+                                        <td>2 orang</td>
+                                        <td><strong>Rp2.450.000</strong>/org</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Bromo Sunrise Experience</strong></td>
+                                        <td>1 Hari • Open Trip</td>
+                                        <td>Kuota operator</td>
+                                        <td><strong>Rp450.000</strong>/org</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Komodo Island Sailing Trip</strong></td>
+                                        <td>3H 2M • Open Trip</td>
+                                        <td>Kuota kapal</td>
+                                        <td><strong>Rp3.450.000</strong>/org</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Jogja Heritage Escape</strong></td>
+                                        <td>3H 2M • Private Trip</td>
+                                        <td>2 orang</td>
+                                        <td><strong>Rp1.850.000</strong>/org</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Raja Ampat Island Discovery</strong></td>
+                                        <td>4H 3M • Private / Group</td>
+                                        <td>4 orang</td>
+                                        <td><strong>Rp6.850.000</strong>/org</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Lombok Coastal Adventure</strong></td>
+                                        <td>3H 2M • Private Trip</td>
+                                        <td>2 orang</td>
+                                        <td><strong>Rp2.150.000</strong>/org</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="pricing-notes-box">
+                            <strong>Ketentuan Informasi Harga & Pemesanan:</strong>
+                            <ul>
+                                <li><i data-lucide="info" width="16" height="16" style="color:var(--teal); flex-shrink:0; margin-top:2px;"></i> <span>Seluruh nominal di atas merupakan <strong>ESTIMASI HARGA DEMO</strong> per orang.</span></li>
+                                <li><i data-lucide="info" width="16" height="16" style="color:var(--teal); flex-shrink:0; margin-top:2px;"></i> <span>Fasilitas yang termasuk dan biaya yang belum termasuk (seperti tiket pesawat, pengeluaran pribadi, atau biaya konservasi tambahan) tercantum pada rincian masing-masing paket.</span></li>
+                                <li><i data-lucide="info" width="16" height="16" style="color:var(--teal); flex-shrink:0; margin-top:2px;"></i> <span>Harga dapat berubah berdasarkan periode perjalanan, jumlah peserta, tipe akomodasi, transportasi, serta ketersediaan layanan. Ketentuan pembayaran akan dikonfirmasi oleh tim kami saat proses booking.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Detailed WhatsApp Inquiry Form -->
+                    <div class="inquiry-card reveal">
+                        <h3>Get Your Travel Quote</h3>
+                        <p>Lengkapi detail rencana liburanmu untuk terhubung langsung dengan konsultan kami di WhatsApp.</p>
+
+                        <form id="detailedInquiryForm" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="inqDest">Destinasi *</label>
+                                    <select id="inqDest" class="form-control" required>
+                                        <option value="">Pilih destinasi...</option>
+                                        <option value="Bali">Bali</option>
+                                        <option value="Bromo">Bromo</option>
+                                        <option value="Labuan Bajo">Labuan Bajo</option>
+                                        <option value="Yogyakarta">Yogyakarta</option>
+                                        <option value="Raja Ampat">Raja Ampat</option>
+                                        <option value="Lombok">Lombok</option>
+                                        <option value="Destinasi Lainnya">Destinasi Lainnya</option>
+                                    </select>
+                                    <span class="form-error" id="errDest">Silakan pilih destinasi tujuan.</span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inqDate">Tanggal Keberangkatan *</label>
+                                    <input type="date" id="inqDate" class="form-control" required>
+                                    <span class="form-error" id="errDate">Silakan tentukan tanggal keberangkatan.</span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inqPax">Jumlah Peserta *</label>
+                                    <input type="number" id="inqPax" class="form-control" min="1" max="200" placeholder="Contoh: 4" required>
+                                    <span class="form-error" id="errPax">Masukkan jumlah peserta minimal 1 orang.</span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="inqType">Jenis Perjalanan *</label>
+                                    <select id="inqType" class="form-control" required>
+                                        <option value="Open Trip">Open Trip</option>
+                                        <option value="Private Trip" selected>Private Trip</option>
+                                        <option value="Family Trip">Family Trip</option>
+                                        <option value="Group Tour">Group Tour</option>
+                                        <option value="Corporate Trip">Corporate Trip</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label for="inqBudget">Estimasi Anggaran per Orang *</label>
+                                    <select id="inqBudget" class="form-control" required>
+                                        <option value="Di bawah Rp1 juta">Di bawah Rp1 juta</option>
+                                        <option value="Rp1–3 juta" selected>Rp1–3 juta</option>
+                                        <option value="Rp3–5 juta">Rp3–5 juta</option>
+                                        <option value="Rp5–10 juta">Rp5–10 juta</option>
+                                        <option value="Di atas Rp10 juta">Di atas Rp10 juta</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label for="inqNotes">Catatan Tambahan</label>
+                                    <textarea id="inqNotes" class="form-control" placeholder="Contoh: Perjalanan bersama keluarga, butuh rekomendasi hotel, atau permintaan khusus lainnya."></textarea>
+                                </div>
+
+                                <div class="form-group form-group--full" style="margin-top:0.35rem;">
+                                    <button type="submit" class="btn btn--whatsapp" style="width:100%;">
+                                        <i data-lucide="message-circle"></i>
+                                        <span>GET YOUR TRAVEL QUOTE</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="formFeedback" class="form-feedback" role="status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             14. HOW TO BOOK
+             ====================================================================== -->
+        <section class="steps-section section-padding">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow eyebrow--teal">SIMPLE PROCESS</span>
+                    <h2 class="editorial-title">Three Simple Steps To Your Next Journey.</h2>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card reveal">
+                        <div class="step-num">01</div>
+                        <h3>CHOOSE YOUR PACKAGE</h3>
+                        <p>Pilih destinasi dan paket wisata yang paling sesuai dengan rencana serta gaya perjalananmu.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <div class="step-num">02</div>
+                        <h3>DISCUSS YOUR PLAN</h3>
+                        <p>Hubungi tim melalui WhatsApp untuk membahas tanggal, jumlah peserta, itinerary, dan estimasi anggaran.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <div class="step-num">03</div>
+                        <h3>CONFIRM YOUR TRIP</h3>
+                        <p>Tim memberikan informasi ketersediaan, penawaran harga final, dan ketentuan pembayaran sebelum booking dikonfirmasi.</p>
+                    </div>
+                </div>
+
+                <div style="text-align:center; margin-top:2.5rem;" class="reveal">
+                    <a href="#" data-wa-context="booking" class="btn btn--teal">
+                        <span>KONSULTASI BOOKING SEKARANG</span>
+                        <i data-lucide="arrow-right" class="arrow-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             15. FAQ ACCORDION
+             ====================================================================== -->
+        <section class="faq-section section-padding">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow eyebrow--teal">HELP & INFORMATION</span>
+                    <h2 class="editorial-title">Frequently Asked Questions.</h2>
+                </div>
+
+                <div class="faq-list" id="faqList">
+                    <div class="faq-item is-open">
+                        <button type="button" class="faq-question" aria-expanded="true">
+                            <span>1. Apakah tersedia private trip dan open trip?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer__inner">
+                                Ya, Nusantara Journey menyediakan pilihan <strong>Private Trip</strong> (seperti paket Bali, Yogyakarta, dan Lombok) maupun <strong>Open Trip</strong> (seperti Bromo Sunrise Experience dan Komodo Island Sailing Trip) yang mengikuti kuota keberangkatan operator.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>2. Apakah itinerary bisa disesuaikan?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer__inner">
+                                Tentu. Kami menyediakan layanan <strong>Custom Itinerary</strong> terutama untuk private trip, family holiday, maupun group tour agar urutan destinasi dan durasi sesuai dengan preferensi perjalananmu. Silakan diskusikan kebutuhanmu melalui WhatsApp.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>3. Apakah harga sudah termasuk tiket pesawat?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer__inner">
+                                Secara umum, estimasi harga paket wisata belum termasuk tiket pesawat menuju kota titik kumpul/destinasi, pengeluaran pribadi, maupun aktivitas tambahan di luar program. Detail komponen yang termasuk dan tidak termasuk tercantum pada setiap deskripsi paket.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>4. Bagaimana jika ingin melakukan perjalanan bersama keluarga atau rombongan?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer__inner">
+                                Kami melayani paket <strong>Family Holiday</strong>, <strong>Group Tour</strong>, serta <strong>Corporate Gathering & Company Outing</strong>. Kamu dapat mengirimkan jumlah peserta dan perkiraan tanggal melalui formulir inquiry atau WhatsApp agar tim kami menyiapkan penawaran yang sesuai.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>5. Bagaimana cara mengetahui jadwal keberangkatan?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer__inner">
+                                Untuk <strong>Private Trip</strong>, tanggal keberangkatan fleksibel mengikuti rencanamu. Sedangkan untuk jadwal kuota <strong>Open Trip</strong> terbaru, silakan hubungi tim kami melalui WhatsApp untuk pengecekan ketersediaan tanggal.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>6. Bagaimana cara melakukan booking?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer__inner">
+                                Pilih paket atau isi form rencana perjalanan, lalu klik tombol WhatsApp untuk berdiskusi dengan tim kami. Setelah detail itinerary, ketersediaan, penawaran harga final, dan ketentuan pembayaran dikonfirmasi, pemesanan perjalananmu akan diproses.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             16. FINAL CTA
+             ====================================================================== -->
+        <section class="final-cta">
+            <div class="final-cta__bg">
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80"
+                    alt="Pemandangan pantai tropis Indonesia saat senja"
+                    loading="lazy"
+                    onerror="this.src='https://placehold.co/1920x800/073B3A/FFFFFF?text=Nusantara+Journey'"
+                >
+                <div class="final-cta__overlay"></div>
+            </div>
+
+            <div class="container final-cta__content reveal">
+                <h2>Where Will Your Next Story Take You?</h2>
+                <p>Ceritakan destinasi impian dan rencana perjalananmu. Kami siap membantu menemukan pilihan perjalanan yang sesuai.</p>
+                <a href="#" data-wa-context="closing" class="btn btn--lime">
+                    <span>PLAN YOUR JOURNEY</span>
+                    <i data-lucide="arrow-right" class="arrow-icon"></i>
+                </a>
+                <div class="final-cta__tagline">Start with a conversation. Let the journey unfold.</div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             16B. DETAIL ALAMAT & PREVIEW GOOGLE MAPS (DI ATAS FOOTER)
+             ====================================================================== -->
+        <section id="location" class="location-section" aria-label="Lokasi Kantor Nusantara Journey">
+            <div class="container">
+                <div class="location-card reveal">
+                    <div class="location-card__info">
+                        <span class="eyebrow eyebrow--teal">LOKASI KAMI</span>
+                        <h2 class="editorial-title">Kunjungi & Konsultasikan Perjalananmu.</h2>
+                        <p style="font-size:0.95rem; color:var(--text-muted);">
+                            Tim konsultan perjalanan kami berbasis di Bogor, Jawa Barat dan siap membantu merencanakan perjalanan wisata Anda ke seluruh penjuru Nusantara.
+                        </p>
+
+                        <div class="location-detail-list">
+                            <div class="location-detail-item">
+                                <div class="location-detail-item__icon">
+                                    <i data-lucide="map-pin" width="18" height="18"></i>
+                                </div>
+                                <div>
+                                    <strong style="display:block; font-size:0.86rem; color:var(--primary-dark);">Alamat Kantor</strong>
+                                    <span>Bogor, Jawa Barat, Indonesia</span>
+                                </div>
+                            </div>
+
+                            <div class="location-detail-item">
+                                <div class="location-detail-item__icon">
+                                    <i data-lucide="clock" width="18" height="18"></i>
+                                </div>
+                                <div>
+                                    <strong style="display:block; font-size:0.86rem; color:var(--primary-dark);">Jam Operasional</strong>
+                                    <span>Senin–Sabtu, 08.00–17.00 WIB (Minggu dengan janji temu)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&query=Bogor%2C+Jawa+Barat%2C+Indonesia"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn--teal"
+                            >
+                                <i data-lucide="external-link" width="18" height="18"></i>
+                                <span>BUKA DI GOOGLE MAPS</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="location-card__map">
+                        <iframe
+                            title="Peta Lokasi Nusantara Journey di Bogor, Jawa Barat"
+                            src="https://maps.google.com/maps?q=Bogor%2C%20Jawa%20Barat%2C%20Indonesia&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================================================================
+         17. FOOTER
+         ====================================================================== -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="brand-logo" style="margin-bottom:1rem;">
+                        <div class="brand-logo__mark">
+                            <img
+                                src="gambarasset/logo.webp"
+                                alt="Logo Nusantara Journey"
+                                width="42"
+                                height="42"
+                            >
+                        </div>
+                        <div class="brand-logo__text">
+                            <span class="brand-logo__name">NUSANTARA JOURNEY</span>
+                            <span class="brand-logo__sub">Jelajahi Lebih. Rasakan Melampaui.</span>
+                        </div>
+                    </div>
+                    <p style="font-size:0.9rem; line-height:1.65; max-width:340px;">
+                        Travel agency untuk membantu merencanakan perjalanan wisata dan pengalaman menjelajahi berbagai destinasi Indonesia.
+                    </p>
+
+                    <!-- 3 Tombol CTA Sosial Media Berbentuk Lingkaran -->
+                    <div class="footer-social-circles" aria-label="Media Sosial dan Kontak Cepat">
+                        <a
+                            href="#"
+                            data-wa-context="hero"
+                            class="social-circle-btn social-circle-btn--wa"
+                            aria-label="WhatsApp Nusantara Journey"
+                            title="WhatsApp: 0895-2960-5601"
+                        >
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12.031 2C6.508 2 2.023 6.485 2.023 12.008c0 1.766.461 3.49 1.337 5.011L2 22l5.125-1.344a9.96 9.96 0 0 0 4.906 1.289h.004c5.522 0 10.007-4.485 10.007-10.008A9.946 9.946 0 0 0 19.11 4.93 9.942 9.942 0 0 0 12.031 2zm5.826 14.129c-.246.693-1.428 1.326-1.986 1.409-.508.076-1.15.108-1.856-.116-.429-.136-.979-.318-1.685-.623-2.966-1.28-4.903-4.267-5.051-4.465-.148-.197-1.206-1.605-1.206-3.062 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.308-.13.604.172.296.766 1.264 1.645 2.048 1.131 1.008 2.084 1.321 2.38 1.469.296.148.468.123.64-.074.173-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.567.345.074.124.074.715-.172 1.408z"/>
+                            </svg>
+                        </a>
+
+                        <a
+                            href="https://www.instagram.com/solusilokal.id/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-circle-btn"
+                            aria-label="Instagram SolusiLokal.id"
+                            title="Instagram @solusilokal.id"
+                        >
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+
+                        <a
+                            href="https://www.tiktok.com/@solusilokal.id"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-circle-btn"
+                            aria-label="TikTok SolusiLokal.id"
+                            title="TikTok @solusilokal.id"
+                        >
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#destinations">Destinasi</a></li>
+                        <li><a href="#packages">Paket Wisata</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Destinations</h4>
+                    <ul class="footer-links">
+                        <li><a href="#packages">Bali Tropical Escape</a></li>
+                        <li><a href="#packages">Bromo Sunrise Experience</a></li>
+                        <li><a href="#packages">Komodo Island Sailing</a></li>
+                        <li><a href="#packages">Jogja Heritage Escape</a></li>
+                        <li><a href="#packages">Raja Ampat Discovery</a></li>
+                        <li><a href="#packages">Lombok Coastal Adventure</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <div class="footer-contact-list">
+                        <div class="footer-contact-item">
+                            <div class="footer-contact-icon">
+                                <i data-lucide="phone" width="16" height="16"></i>
+                            </div>
+                            <div class="footer-contact-text">
+                                <span class="footer-contact-label">WhatsApp</span>
+                                <a href="#" data-wa-context="hero" class="footer-contact-value">0895-2960-5601</a>
+                            </div>
+                        </div>
+
+                        <div class="footer-contact-item">
+                            <div class="footer-contact-icon">
+                                <i data-lucide="map-pin" width="16" height="16"></i>
+                            </div>
+                            <div class="footer-contact-text">
+                                <span class="footer-contact-label">Alamat</span>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Bogor%2C+Jawa+Barat%2C+Indonesia" target="_blank" rel="noopener noreferrer" class="footer-contact-value">Bogor, Jawa Barat, Indonesia</a>
+                            </div>
+                        </div>
+
+                        <div class="footer-contact-item">
+                            <div class="footer-contact-icon">
+                                <i data-lucide="clock" width="16" height="16"></i>
+                            </div>
+                            <div class="footer-contact-text">
+                                <span class="footer-contact-label">Jam Operasional</span>
+                                <span class="footer-contact-value">Senin–Sabtu, 08.00–17.00 WIB<br>Minggu: Dengan janji terlebih dahulu</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <span>© 2026 Nusantara Journey. All Rights Reserved.</span>
+                <span>
+                    <a href="https://www.solusilokal.id/" target="_blank" rel="noopener noreferrer" class="footer__dev-link">
+                        Developed by SolusiLokal.id
+                    </a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================================
+         PACKAGE DETAIL MODAL
+         ====================================================================== -->
+    <div id="packageModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-box">
+            <button type="button" id="closePkgModal" class="modal-close" aria-label="Tutup Detail Paket">
+                <i data-lucide="x" width="20" height="20"></i>
+            </button>
+            <div class="modal-hero">
+                <img id="modalImg" src="" alt="">
+                <div class="modal-hero__overlay">
+                    <span id="modalBadge" class="badge-pill badge-pill--type" style="width:fit-content; margin-bottom:0.5rem;"></span>
+                    <h3 id="modalTitle" style="font-size:1.65rem; font-weight:800;"></h3>
+                    <span id="modalLoc" style="font-size:0.88rem; color:var(--lime-accent);"></span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta-grid">
+                    <div class="modal-meta-item">
+                        <span>Durasi</span>
+                        <strong id="modalDuration"></strong>
+                    </div>
+                    <div class="modal-meta-item">
+                        <span>Minimum Peserta</span>
+                        <strong id="modalMinPax"></strong>
+                    </div>
+                    <div class="modal-meta-item">
+                        <span>Estimasi Harga Demo</span>
+                        <strong id="modalPrice" style="color:var(--teal);"></strong>
+                    </div>
+                </div>
+
+                <p id="modalDesc" style="font-size:0.95rem; color:var(--text-dark); margin-bottom:1rem;"></p>
+
+                <div>
+                    <h4 style="font-size:0.9rem; color:var(--primary-dark); margin-bottom:0.5rem;">Destinasi Contoh:</h4>
+                    <div id="modalDestinations" style="display:flex; flex-wrap:wrap; gap:0.45rem;"></div>
+                </div>
+
+                <div class="modal-lists">
+                    <div class="modal-list-box">
+                        <h4>Fasilitas Contoh Termasuk:</h4>
+                        <ul id="modalIncludes"></ul>
+                    </div>
+                    <div class="modal-list-box">
+                        <h4>Tidak Termasuk:</h4>
+                        <ul id="modalExcludes"></ul>
+                    </div>
+                </div>
+
+                <p style="font-size:0.78rem; color:var(--text-muted); margin-bottom:1.25rem;">
+                    *ESTIMASI HARGA DEMO. Harga dapat berubah berdasarkan periode perjalanan, jumlah peserta, tipe akomodasi, transportasi, serta ketersediaan layanan.
+                </p>
+
+                <a id="modalWaBtn" href="#" target="_blank" rel="noopener" class="btn btn--whatsapp" style="width:100%;">
+                    <i data-lucide="message-circle"></i>
+                    <span>TANYA PAKET INI VIA WHATSAPP</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         GALLERY LIGHTBOX MODAL
+         ====================================================================== -->
+    <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Galeri Foto Destinasi">
+        <button type="button" id="closeLightbox" class="modal-close" aria-label="Tutup Galeri">
+            <i data-lucide="x" width="22" height="22"></i>
+        </button>
+        <button type="button" id="prevLightbox" class="lightbox-nav lightbox-prev" aria-label="Foto Sebelumnya">
+            <i data-lucide="chevron-left" width="24" height="24"></i>
+        </button>
+        <div class="lightbox-box">
+            <img id="lightboxImg" class="lightbox-img" src="" alt="">
+            <div id="lightboxCaption" class="lightbox-caption"></div>
+        </div>
+        <button type="button" id="nextLightbox" class="lightbox-nav lightbox-next" aria-label="Foto Berikutnya">
+            <i data-lucide="chevron-right" width="24" height="24"></i>
+        </button>
+    </div>
+
+    <!-- ======================================================================
+         FLOATING WHATSAPP BUTTON (LOGO WHATSAPP RESMI)
+         ====================================================================== -->
+    <div class="floating-wa">
+        <span class="floating-wa__tooltip">Chat WhatsApp</span>
+        <a href="#" data-wa-context="hero" class="floating-wa__btn" aria-label="Chat dengan Nusantara Journey di WhatsApp">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2C6.508 2 2.023 6.485 2.023 12.008c0 1.766.461 3.49 1.337 5.011L2 22l5.125-1.344a9.96 9.96 0 0 0 4.906 1.289h.004c5.522 0 10.007-4.485 10.007-10.008A9.946 9.946 0 0 0 19.11 4.93 9.942 9.942 0 0 0 12.031 2zm5.826 14.129c-.246.693-1.428 1.326-1.986 1.409-.508.076-1.15.108-1.856-.116-.429-.136-.979-.318-1.685-.623-2.966-1.28-4.903-4.267-5.051-4.465-.148-.197-1.206-1.605-1.206-3.062 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.308-.13.604.172.296.766 1.264 1.645 2.048 1.131 1.008 2.084 1.321 2.38 1.469.296.148.468.123.64-.074.173-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.567.345.074.124.074.715-.172 1.408z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- ======================================================================
+         JAVASCRIPT APPLICATION LOGIC
+         ====================================================================== -->
+    <script>
+        /**
+         * ====================================================================
+         * 1. GLOBAL CONFIGURATION
+         * ====================================================================
+         */
+        const SITE_CONFIG = {
+            brandName: "Nusantara Journey",
+            whatsappNumber: "6289529605601",
+            instagramUrl: "https://www.instagram.com/solusilokal.id/",
+            tiktokUrl: "https://www.tiktok.com/@solusilokal.id"
+        };
+
+        /**
+         * ====================================================================
+         * 2. HERO DESTINATIONS DATA (DINAMIS SESUAI DESTINASI TUJUAN)
+         * ====================================================================
+         */
+        const HERO_DESTINATIONS = [
+            {
+                key: "Raja Ampat",
+                title: "RAJA AMPAT",
+                subtitle: "Papua Barat Daya, Indonesia",
+                image: "https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=1920&q=85",
+                alt: "Panorama gugusan pulau karst dan perairan biru jernih Raja Ampat, Papua Barat Daya"
+            },
+            {
+                key: "Labuan Bajo",
+                title: "LABUAN BAJO",
+                subtitle: "Nusa Tenggara Timur, Indonesia",
+                image: "gambarasset/hero1_converted.webp",
+                alt: "Panorama perbukitan dan teluk Pulau Padar di Labuan Bajo, NTT"
+            },
+            {
+                key: "Bali",
+                title: "BALI",
+                subtitle: "Pulau Dewata, Indonesia",
+                image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1920&q=85",
+                alt: "Tebing pesisir dan pura ikonik di pulau Bali, Indonesia"
+            },
+            {
+                key: "Bromo",
+                title: "BROMO",
+                subtitle: "Jawa Timur, Indonesia",
+                image: "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1920&q=85",
+                alt: "Pemandangan matahari terbit di kawasan Gunung Bromo, Jawa Timur"
+            },
+            {
+                key: "Yogyakarta",
+                title: "YOGYAKARTA",
+                subtitle: "DI Yogyakarta, Indonesia",
+                image: "gambarasset/hero2_converted.webp",
+                alt: "Arsitektur bersejarah Candi Prambanan di Yogyakarta"
+            },
+            {
+                key: "Lombok",
+                title: "LOMBOK",
+                subtitle: "Nusa Tenggara Barat, Indonesia",
+                image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=85",
+                alt: "Pantai tropis berpasir putih dengan air laut biru jernih di Lombok"
+            }
+        ];
+
+        /**
+         * ====================================================================
+         * 3. TOUR PACKAGES DATA CATALOG
+         * ====================================================================
+         */
+        const TOUR_PACKAGES = [
+            {
+                id: "pkg-01",
+                name: "Bali Tropical Escape",
+                location: "Bali, Indonesia",
+                heroKey: "Bali",
+                duration: "3 Hari 2 Malam",
+                type: "Private Trip",
+                categories: ["private", "nature", "cultural"],
+                priceFormatted: "Rp2.450.000",
+                minParticipants: "2 orang",
+                image: "gambarasset/gambar3_converted.webp",
+                alt: "Tebing pesisir Pura Uluwatu dan pantai tropis Bali",
+                description: "Nikmati suasana tropis Bali dengan kombinasi wisata alam, pantai, dan pengalaman budaya yang menarik.",
+                destinations: ["Pantai Pandawa", "Pura Uluwatu", "Garuda Wisnu Kencana", "Pantai Melasti"],
+                includes: [
+                    "Transportasi lokal selama itinerary",
+                    "Akomodasi 2 malam",
+                    "Driver",
+                    "Air mineral",
+                    "Sarapan hotel",
+                    "Tiket objek wisata sesuai itinerary"
+                ],
+                excludes: [
+                    "Tiket pesawat",
+                    "Pengeluaran pribadi",
+                    "Makan di luar program",
+                    "Aktivitas tambahan"
+                ]
+            },
+            {
+                id: "pkg-02",
+                name: "Bromo Sunrise Experience",
+                location: "Taman Nasional Bromo Tengger Semeru, Jawa Timur",
+                heroKey: "Bromo",
+                duration: "1 Hari",
+                type: "Open Trip",
+                categories: ["open", "nature"],
+                priceFormatted: "Rp450.000",
+                minParticipants: "Mengikuti kuota keberangkatan operator",
+                image: "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=900&q=80",
+                alt: "Matahari terbit di Gunung Bromo dan Lautan Pasir Jawa Timur",
+                description: "Saksikan matahari terbit di kawasan Bromo, menikmati lanskap pegunungan, dan menjelajahi keindahan lautan pasir.",
+                destinations: ["Penanjakan", "Kawah Bromo", "Lautan Pasir", "Bukit Teletubbies"],
+                includes: [
+                    "Transportasi jeep wisata",
+                    "Guide lokal",
+                    "Transportasi penjemputan sesuai titik kumpul",
+                    "Koordinasi perjalanan"
+                ],
+                excludes: [
+                    "Tiket menuju Malang atau Surabaya",
+                    "Makan pribadi",
+                    "Sewa kuda",
+                    "Pengeluaran pribadi"
+                ]
+            },
+            {
+                id: "pkg-03",
+                name: "Komodo Island Sailing Trip",
+                location: "Labuan Bajo, Nusa Tenggara Timur",
+                heroKey: "Labuan Bajo",
+                duration: "3 Hari 2 Malam",
+                type: "Open Trip",
+                categories: ["open", "nature"],
+                priceFormatted: "Rp3.450.000",
+                minParticipants: "Mengikuti kuota kapal",
+                image: "gambarasset/gambar4_converted.webp",
+                alt: "Perairan Flores dan Pulau Padar Labuan Bajo NTT",
+                description: "Jelajahi perairan Flores, menikmati panorama pulau-pulau eksotis, snorkeling, dan pengalaman berlayar menggunakan kapal wisata.",
+                destinations: ["Pulau Padar", "Pulau Komodo", "Pink Beach", "Manta Point", "Pulau Kelor"],
+                includes: [
+                    "Kapal wisata sesuai kelas paket",
+                    "Akomodasi di kapal",
+                    "Makan sesuai itinerary",
+                    "Guide",
+                    "Peralatan snorkeling",
+                    "Dokumentasi sesuai paket"
+                ],
+                excludes: [
+                    "Tiket pesawat",
+                    "Pengeluaran pribadi",
+                    "Biaya tambahan kawasan konservasi jika belum tercantum",
+                    "Aktivitas tambahan"
+                ]
+            },
+            {
+                id: "pkg-04",
+                name: "Jogja Heritage Escape",
+                location: "Yogyakarta, DI Yogyakarta",
+                heroKey: "Yogyakarta",
+                duration: "3 Hari 2 Malam",
+                type: "Private Trip",
+                categories: ["private", "cultural"],
+                priceFormatted: "Rp1.850.000",
+                minParticipants: "2 orang",
+                image: "gambarasset/gambar5_converted.webp",
+                alt: "Kompleks Candi Prambanan dan wisata budaya Yogyakarta",
+                description: "Eksplorasi warisan sejarah, keraton, kuliner ikonik, dan lanskap senja Yogyakarta dalam perjalanan private yang nyaman.",
+                destinations: ["Candi Prambanan", "Keraton Yogyakarta", "Malioboro", "Taman Sari", "HeHa Sky View"],
+                includes: [
+                    "Transportasi wisata",
+                    "Penginapan 2 malam",
+                    "Driver",
+                    "Air mineral",
+                    "Sarapan sesuai paket"
+                ],
+                excludes: [
+                    "Tiket pesawat / kereta api",
+                    "Pengeluaran pribadi",
+                    "Makan di luar program",
+                    "Aktivitas tambahan"
+                ]
+            },
+            {
+                id: "pkg-05",
+                name: "Raja Ampat Island Discovery",
+                location: "Raja Ampat, Papua Barat Daya",
+                heroKey: "Raja Ampat",
+                duration: "4 Hari 3 Malam",
+                type: "Private / Group Trip",
+                categories: ["private", "nature"],
+                priceFormatted: "Rp6.850.000",
+                minParticipants: "4 orang",
+                image: "https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=900&q=80",
+                alt: "Gugusan pulau karst Piaynemo Raja Ampat Papua Barat Daya",
+                description: "Menjelajahi keajaiban gugusan pulau karst, laguna bintang, pasir timbul, serta pesona bahari Raja Ampat.",
+                destinations: ["Piaynemo", "Telaga Bintang", "Pasir Timbul", "Pulau Arborek"],
+                includes: [
+                    "Transportasi laut sesuai itinerary",
+                    "Akomodasi sesuai kelas paket",
+                    "Guide lokal",
+                    "Makan sesuai program",
+                    "Transportasi wisata lokal"
+                ],
+                excludes: [
+                    "Tiket pesawat",
+                    "Biaya tambahan konservasi yang belum tercantum",
+                    "Pengeluaran pribadi"
+                ]
+            },
+            {
+                id: "pkg-06",
+                name: "Lombok Coastal Adventure",
+                location: "Lombok, Nusa Tenggara Barat",
+                heroKey: "Lombok",
+                duration: "3 Hari 2 Malam",
+                type: "Private Trip",
+                categories: ["private", "nature", "cultural"],
+                priceFormatted: "Rp2.150.000",
+                minParticipants: "2 orang",
+                image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+                alt: "Pantai tropis Kuta Mandalika dan Bukit Merese di Lombok NTB",
+                description: "Nikmati keindahan pesisir selatan Lombok, perbukitan hijau menghadap samudra, serta tradisi autentik Desa Sade.",
+                destinations: ["Pantai Kuta Mandalika", "Bukit Merese", "Pantai Tanjung Aan", "Desa Sade"],
+                includes: [
+                    "Transportasi wisata",
+                    "Akomodasi 2 malam",
+                    "Driver",
+                    "Air mineral",
+                    "Sarapan sesuai paket"
+                ],
+                excludes: [
+                    "Tiket pesawat",
+                    "Pengeluaran pribadi",
+                    "Makan di luar program",
+                    "Aktivitas tambahan"
+                ]
+            }
+        ];
+
+        const GALLERY_DATA = [
+            {
+                src: "https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=1400&q=85",
+                category: "Destinations",
+                caption: "Piaynemo, Raja Ampat — Papua Barat Daya"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1400&q=85",
+                category: "Nature",
+                caption: "Kaldera Bromo — Taman Nasional Bromo Tengger Semeru"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1400&q=85",
+                category: "Beach",
+                caption: "Pesisir Selatan Bali — Indonesia"
+            },
+            {
+                src: "gambarasset/hero1_converted.webp",
+                category: "Travel Moments",
+                caption: "Pulau Padar — Labuan Bajo, Nusa Tenggara Timur"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1584810359583-96fc3448beaa?auto=format&fit=crop&w=1400&q=85",
+                category: "Culture",
+                caption: "Candi Prambanan — Yogyakarta"
+            }
+        ];
+
+        /**
+         * ====================================================================
+         * 4. DYNAMIC HERO DESTINATION SWITCHER
+         * ====================================================================
+         */
+        let currentHeroIndex = 0;
+        let heroAutoSlideTimer = null;
+
+        function setHeroDestinationByKey(destKey, restartTimer = true) {
+            const idx = HERO_DESTINATIONS.findIndex(
+                item => item.key.toLowerCase() === destKey.toLowerCase()
+            );
+            if (idx === -1) return;
+
+            currentHeroIndex = idx;
+            const target = HERO_DESTINATIONS[idx];
+            const heroImg = document.getElementById("heroBgImg");
+            const heroTitle = document.getElementById("heroLocTitle");
+            const heroSub = document.getElementById("heroLocSub");
+
+            heroImg.classList.add("is-fading");
+            setTimeout(() => {
+                heroImg.src = target.image;
+                heroImg.alt = target.alt;
+                heroTitle.textContent = target.title;
+                heroSub.textContent = target.subtitle;
+                heroImg.classList.remove("is-fading");
+            }, 220);
+
+            document.querySelectorAll(".hero__dot").forEach((dot, i) => {
+                dot.classList.toggle("is-active", i === idx);
+            });
+
+            if (restartTimer) {
+                startHeroAutoSlide();
+            }
+        }
+
+        function initHeroSwitcher() {
+            const dotsWrap = document.getElementById("heroDots");
+            dotsWrap.innerHTML = HERO_DESTINATIONS.map((dest, idx) => `
+                <button
+                    type="button"
+                    class="hero__dot ${idx === 0 ? "is-active" : ""}"
+                    data-hero-idx="${idx}"
+                    aria-label="Tampilkan destinasi ${dest.title}"
+                    title="${dest.title}"
+                ></button>
+            `).join("");
+
+            dotsWrap.addEventListener("click", e => {
+                const dot = e.target.closest("[data-hero-idx]");
+                if (dot) {
+                    const idx = Number(dot.dataset.heroIdx);
+                    setHeroDestinationByKey(HERO_DESTINATIONS[idx].key, true);
+                }
+            });
+
+            // Sync hero background when user changes destination in Quick Inquiry Bar or Detailed Form
+            const quickDestSelect = document.getElementById("quickDest");
+            if (quickDestSelect) {
+                quickDestSelect.addEventListener("change", e => {
+                    setHeroDestinationByKey(e.target.value, true);
+                });
+            }
+
+            const inqDestSelect = document.getElementById("inqDest");
+            if (inqDestSelect) {
+                inqDestSelect.addEventListener("change", e => {
+                    if (e.target.value) {
+                        setHeroDestinationByKey(e.target.value, true);
+                    }
+                });
+            }
+
+            startHeroAutoSlide();
+        }
+
+        function startHeroAutoSlide() {
+            if (heroAutoSlideTimer) clearInterval(heroAutoSlideTimer);
+            heroAutoSlideTimer = setInterval(() => {
+                const nextIndex = (currentHeroIndex + 1) % HERO_DESTINATIONS.length;
+                setHeroDestinationByKey(HERO_DESTINATIONS[nextIndex].key, false);
+            }, 6000);
+        }
+
+        /**
+         * ====================================================================
+         * 5. WHATSAPP CONVERSION HELPER
+         * ====================================================================
+         */
+        function buildWhatsAppUrl(message) {
+            const cleanNumber = SITE_CONFIG.whatsappNumber.replace(/\D/g, "");
+            return `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`;
+        }
+
+        function getContextualMessage(context, param = "") {
+            switch (context) {
+                case "hero":
+                    return "Halo Nusantara Journey, saya ingin berkonsultasi mengenai paket perjalanan yang tersedia.";
+                case "package":
+                    return `Halo Nusantara Journey, saya tertarik dengan paket ${param}. Mohon informasi lengkap mengenai itinerary, fasilitas, harga, dan jadwal keberangkatan.`;
+                case "destination":
+                    return `Halo Nusantara Journey, saya tertarik melakukan perjalanan ke ${param}. Bisa dibantu memberikan informasi paket yang tersedia?`;
+                case "experience":
+                    return `Halo Nusantara Journey, saya tertarik dengan konsep perjalanan ${param}. Bisa dibantu memberikan rekomendasi paket yang tersedia?`;
+                case "itinerary":
+                    return "Halo Nusantara Journey, saya ingin meminta informasi lengkap mengenai itinerary perjalanan.";
+                case "booking":
+                    return "Halo Nusantara Journey, saya ingin berkonsultasi untuk melakukan booking perjalanan.";
+                case "closing":
+                    return "Halo Nusantara Journey, saya ingin merencanakan liburan. Bisa dibantu memilih paket yang sesuai dengan kebutuhan dan anggaran saya?";
+                default:
+                    return "Halo Nusantara Journey, saya ingin berkonsultasi mengenai paket perjalanan yang tersedia.";
+            }
+        }
+
+        /**
+         * ====================================================================
+         * 6. RENDER PACKAGES & FILTERING
+         * ====================================================================
+         */
+        const packagesGrid = document.getElementById("packagesGrid");
+
+        function renderPackages(filter = "all") {
+            const filtered = filter === "all"
+                ? TOUR_PACKAGES
+                : TOUR_PACKAGES.filter(pkg => pkg.categories.includes(filter));
+
+            packagesGrid.innerHTML = filtered.map(pkg => {
+                const waPackageUrl = buildWhatsAppUrl(getContextualMessage("package", pkg.name));
+                const shortIncludes = pkg.includes.slice(0, 3);
+
+                return `
+                    <article class="pkg-card" data-pkg-hero="${pkg.heroKey}">
+                        <div class="pkg-card__media">
+                            <img
+                                src="${pkg.image}"
+                                alt="${pkg.alt}"
+                                loading="lazy"
+                                onerror="this.src='https://placehold.co/800x600/073B3A/FFFFFF?text=${encodeURIComponent(pkg.name)}'"
+                            >
+                            <div class="pkg-card__badges">
+                                <span class="badge-pill badge-pill--type">${pkg.type}</span>
+                                <span class="badge-pill badge-pill--duration">${pkg.duration}</span>
+                            </div>
+                        </div>
+                        <div class="pkg-card__body">
+                            <div class="pkg-card__loc">
+                                <i data-lucide="map-pin" width="14" height="14"></i>
+                                <span>${pkg.location}</span>
+                            </div>
+                            <h3 class="pkg-card__title">${pkg.name}</h3>
+                            <div class="pkg-card__highlights">
+                                ${shortIncludes.map(item => `<span class="highlight-chip">${item}</span>`).join("")}
+                                <span class="highlight-chip">+${pkg.includes.length - 3} lainnya</span>
+                            </div>
+                            <div class="pkg-card__price-box">
+                                <span class="demo-price-tag">ESTIMASI HARGA DEMO</span>
+                                <div class="pkg-card__price">${pkg.priceFormatted} <span>/ orang</span></div>
+                            </div>
+                            <div class="pkg-card__actions">
+                                <button type="button" class="btn btn--outline-dark" data-detail-id="${pkg.id}">
+                                    <span>VIEW DETAILS</span>
+                                </button>
+                                <a href="${waPackageUrl}" target="_blank" rel="noopener" class="btn btn--whatsapp">
+                                    <span>ASK THIS PACKAGE</span>
+                                    <i data-lucide="arrow-right" class="arrow-icon"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+
+            lucide.createIcons();
+        }
+
+        // Filter button listeners
+        document.querySelectorAll(".filter-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("is-active"));
+                btn.classList.add("is-active");
+                renderPackages(btn.dataset.filter);
+            });
+        });
+
+        /**
+         * ====================================================================
+         * 7. PACKAGE DETAIL MODAL
+         * ====================================================================
+         */
+        const packageModal = document.getElementById("packageModal");
+        const closePkgModal = document.getElementById("closePkgModal");
+
+        function openPackageModal(pkgId) {
+            const pkg = TOUR_PACKAGES.find(item => item.id === pkgId);
+            if (!pkg) return;
+
+            setHeroDestinationByKey(pkg.heroKey, true);
+
+            document.getElementById("modalImg").src = pkg.image;
+            document.getElementById("modalImg").alt = pkg.alt;
+            document.getElementById("modalBadge").textContent = pkg.type;
+            document.getElementById("modalTitle").textContent = pkg.name;
+            document.getElementById("modalLoc").textContent = pkg.location;
+            document.getElementById("modalDuration").textContent = pkg.duration;
+            document.getElementById("modalMinPax").textContent = pkg.minParticipants;
+            document.getElementById("modalPrice").textContent = `${pkg.priceFormatted}/orang`;
+            document.getElementById("modalDesc").textContent = pkg.description;
+
+            document.getElementById("modalDestinations").innerHTML = pkg.destinations
+                .map(d => `<span class="highlight-chip" style="background:var(--white); border-color:#DCE3E0; color:var(--text-dark);">${d}</span>`)
+                .join("");
+
+            document.getElementById("modalIncludes").innerHTML = pkg.includes
+                .map(inc => `<li><i data-lucide="check" width="15" height="15" style="color:var(--teal); flex-shrink:0; margin-top:3px;"></i><span>${inc}</span></li>`)
+                .join("");
+
+            document.getElementById("modalExcludes").innerHTML = pkg.excludes
+                .map(exc => `<li><i data-lucide="x" width="15" height="15" style="color:#C93B2B; flex-shrink:0; margin-top:3px;"></i><span>${exc}</span></li>`)
+                .join("");
+
+            document.getElementById("modalWaBtn").href = buildWhatsAppUrl(getContextualMessage("package", pkg.name));
+
+            packageModal.classList.add("is-open");
+            document.body.style.overflow = "hidden";
+            lucide.createIcons();
+        }
+
+        function closeModals() {
+            packageModal.classList.remove("is-open");
+            lightboxModal.classList.remove("is-open");
+            document.body.style.overflow = "";
+        }
+
+        packagesGrid.addEventListener("click", e => {
+            const detailBtn = e.target.closest("[data-detail-id]");
+            if (detailBtn) {
+                openPackageModal(detailBtn.dataset.detailId);
+            }
+        });
+
+        closePkgModal.addEventListener("click", closeModals);
+        packageModal.addEventListener("click", e => {
+            if (e.target === packageModal) closeModals();
+        });
+
+        /**
+         * ====================================================================
+         * 8. GALLERY LIGHTBOX
+         * ====================================================================
+         */
+        const lightboxModal = document.getElementById("lightboxModal");
+        const lightboxImg = document.getElementById("lightboxImg");
+        const lightboxCaption = document.getElementById("lightboxCaption");
+        let currentSlide = 0;
+
+        function showLightbox(index) {
+            currentSlide = (index + GALLERY_DATA.length) % GALLERY_DATA.length;
+            const item = GALLERY_DATA[currentSlide];
+            lightboxImg.src = item.src;
+            lightboxImg.alt = item.caption;
+            lightboxCaption.innerHTML = `<div style="font-size:0.75rem; color:var(--lime-accent); letter-spacing:0.14em; text-transform:uppercase;">${item.category}</div><div>${item.caption}</div>`;
+            lightboxModal.classList.add("is-open");
+            document.body.style.overflow = "hidden";
+        }
+
+        document.getElementById("galleryGrid").addEventListener("click", e => {
+            const card = e.target.closest(".gallery-item");
+            if (card) {
+                showLightbox(Number(card.dataset.index));
+            }
+        });
+
+        document.getElementById("closeLightbox").addEventListener("click", closeModals);
+        document.getElementById("prevLightbox").addEventListener("click", () => showLightbox(currentSlide - 1));
+        document.getElementById("nextLightbox").addEventListener("click", () => showLightbox(currentSlide + 1));
+        lightboxModal.addEventListener("click", e => {
+            if (e.target === lightboxModal) closeModals();
+        });
+
+        document.addEventListener("keydown", e => {
+            if (e.key === "Escape") {
+                closeModals();
+                closeMobileMenu();
+            }
+            if (lightboxModal.classList.contains("is-open")) {
+                if (e.key === "ArrowLeft") showLightbox(currentSlide - 1);
+                if (e.key === "ArrowRight") showLightbox(currentSlide + 1);
+            }
+        });
+
+        /**
+         * ====================================================================
+         * 9. CONTEXTUAL WHATSAPP LINKS
+         * ====================================================================
+         */
+        function bindStaticWhatsAppLinks() {
+            document.querySelectorAll("[data-wa-context]").forEach(el => {
+                const ctx = el.dataset.waContext;
+                el.href = buildWhatsAppUrl(getContextualMessage(ctx));
+                el.target = "_blank";
+                el.rel = "noopener";
+            });
+
+            document.querySelectorAll("[data-wa-exp]").forEach(el => {
+                const exp = el.dataset.waExp;
+                el.href = buildWhatsAppUrl(getContextualMessage("experience", exp));
+                el.target = "_blank";
+                el.rel = "noopener";
+            });
+
+            document.querySelectorAll("[data-dest-wa]").forEach(card => {
+                card.addEventListener("mouseenter", () => {
+                    if (card.dataset.heroKey) {
+                        setHeroDestinationByKey(card.dataset.heroKey, true);
+                    }
+                });
+                card.addEventListener("click", () => {
+                    const dest = card.dataset.destWa;
+                    window.open(buildWhatsAppUrl(getContextualMessage("destination", dest)), "_blank", "noopener");
+                });
+            });
+        }
+
+        /**
+         * ====================================================================
+         * 10. INQUIRY FORMS (HERO QUICK BAR & DETAILED QUOTE FORM)
+         * ====================================================================
+         */
+        function formatDateIndonesian(dateStr) {
+            if (!dateStr) return "Belum ditentukan";
+            const date = new Date(dateStr + "T00:00:00");
+            return date.toLocaleDateString("id-ID", {
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            });
+        }
+
+        // Quick Inquiry Bar
+        document.getElementById("quickInquiryForm").addEventListener("submit", e => {
+            e.preventDefault();
+            const dest = document.getElementById("quickDest").value;
+            const dateVal = document.getElementById("quickDate").value;
+            const travelers = document.getElementById("quickTravelers").value || "2";
+            const tripType = document.getElementById("quickType").value;
+
+            const message = [
+                "Halo Nusantara Journey, saya ingin berkonsultasi mengenai perjalanan.",
+                `Destinasi: ${dest}`,
+                `Tanggal: ${formatDateIndonesian(dateVal)}`,
+                `Jumlah peserta: ${travelers} orang`,
+                `Jenis trip: ${tripType}`,
+                "Mohon informasi paket yang sesuai. Terima kasih."
+            ].join("\n");
+
+            window.open(buildWhatsAppUrl(message), "_blank", "noopener");
+        });
+
+        // Detailed Inquiry Form
+        document.getElementById("detailedInquiryForm").addEventListener("submit", e => {
+            e.preventDefault();
+            const dest = document.getElementById("inqDest").value.trim();
+            const dateVal = document.getElementById("inqDate").value.trim();
+            const pax = document.getElementById("inqPax").value.trim();
+            const tripType = document.getElementById("inqType").value;
+            const budget = document.getElementById("inqBudget").value;
+            const notes = document.getElementById("inqNotes").value.trim() || "-";
+
+            const errDest = document.getElementById("errDest");
+            const errDate = document.getElementById("errDate");
+            const errPax = document.getElementById("errPax");
+            const feedback = document.getElementById("formFeedback");
+
+            let valid = true;
+
+            if (!dest) {
+                errDest.classList.add("is-visible");
+                valid = false;
+            } else {
+                errDest.classList.remove("is-visible");
+            }
+
+            if (!dateVal) {
+                errDate.classList.add("is-visible");
+                valid = false;
+            } else {
+                errDate.classList.remove("is-visible");
+            }
+
+            if (!pax || Number(pax) < 1) {
+                errPax.classList.add("is-visible");
+                valid = false;
+            } else {
+                errPax.classList.remove("is-visible");
+            }
+
+            if (!valid) return;
+
+            const structuredMessage = [
+                "Halo Nusantara Journey, saya ingin berkonsultasi mengenai perjalanan.",
+                `Destinasi: ${dest}`,
+                `Tanggal: ${formatDateIndonesian(dateVal)}`,
+                `Jumlah peserta: ${pax} orang`,
+                `Jenis trip: ${tripType}`,
+                `Anggaran: ${budget}`,
+                `Catatan: ${notes}`,
+                "Mohon informasi paket yang sesuai. Terima kasih."
+            ].join("\n");
+
+            feedback.textContent = "Detail perjalanan berhasil disiapkan. Mengarahkan ke WhatsApp...";
+            feedback.className = "form-feedback is-success";
+
+            setTimeout(() => {
+                window.open(buildWhatsAppUrl(structuredMessage), "_blank", "noopener");
+            }, 350);
+        });
+
+        /**
+         * ====================================================================
+         * 11. FAQ ACCORDION (SINGLE OPEN ITEM)
+         * ====================================================================
+         */
+        document.getElementById("faqList").addEventListener("click", e => {
+            const btn = e.target.closest(".faq-question");
+            if (!btn) return;
+
+            const item = btn.parentElement;
+            const isOpen = item.classList.contains("is-open");
+
+            document.querySelectorAll(".faq-item").forEach(faq => {
+                faq.classList.remove("is-open");
+                faq.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+            });
+
+            if (!isOpen) {
+                item.classList.add("is-open");
+                btn.setAttribute("aria-expanded", "true");
+            }
+        });
+
+        /**
+         * ====================================================================
+         * 12. NAVIGATION SCROLL & MOBILE DRAWER
+         * ====================================================================
+         */
+        const navbar = document.getElementById("navbar");
+        const navLinks = document.querySelectorAll(".nav-link");
+        const sections = document.querySelectorAll("section[id]");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 45) {
+                navbar.classList.add("is-scrolled");
+            } else {
+                navbar.classList.remove("is-scrolled");
+            }
+
+            let currentSectionId = "home";
+            sections.forEach(sec => {
+                const top = sec.offsetTop - 140;
+                if (window.scrollY >= top) {
+                    currentSectionId = sec.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.toggle("is-active", link.getAttribute("href") === `#${currentSectionId}`);
+            });
+        }, { passive: true });
+
+        const hamburgerBtn = document.getElementById("hamburgerBtn");
+        const closeMobileBtn = document.getElementById("closeMobileBtn");
+        const mobileDrawer = document.getElementById("mobileDrawer");
+        const mobileOverlay = document.getElementById("mobileOverlay");
+
+        function openMobileMenu() {
+            mobileDrawer.classList.add("is-open");
+            mobileOverlay.classList.add("is-open");
+            hamburgerBtn.setAttribute("aria-expanded", "true");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeMobileMenu() {
+            mobileDrawer.classList.remove("is-open");
+            mobileOverlay.classList.remove("is-open");
+            hamburgerBtn.setAttribute("aria-expanded", "false");
+            document.body.style.overflow = "";
+        }
+
+        hamburgerBtn.addEventListener("click", openMobileMenu);
+        closeMobileBtn.addEventListener("click", closeMobileMenu);
+        mobileOverlay.addEventListener("click", closeMobileMenu);
+        document.querySelectorAll(".mobile-drawer__link").forEach(link => {
+            link.addEventListener("click", closeMobileMenu);
+        });
+
+        /**
+         * ====================================================================
+         * 13. INTERSECTION OBSERVER SCROLL REVEAL & LOADER INIT
+         * ====================================================================
+         */
+        function initScrollReveal() {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
+
+            document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            const today = new Date().toISOString().split("T")[0];
+            document.getElementById("quickDate").min = today;
+            document.getElementById("inqDate").min = today;
+
+            initHeroSwitcher();
+            renderPackages("all");
+            bindStaticWhatsAppLinks();
+            lucide.createIcons();
+            initScrollReveal();
+
+            setTimeout(() => {
+                document.getElementById("pageLoader").classList.add("is-hidden");
+            }, 650);
+        });
+    </script>
+</body>
+</html>
